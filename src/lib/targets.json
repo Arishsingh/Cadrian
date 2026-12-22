@@ -1,0 +1,2777 @@
+[
+ {
+  "id": "Q139888153",
+  "name": "A&D Mortgage, LLC",
+  "industry": "fintech",
+  "about": "Wholesale mortgage lender that works with mortgage brokers and smaller lenders. It offers conventional, government and non-QM home loans",
+  "website": "https://admortgage.com",
+  "linkedin": "https://www.linkedin.com/company/admortgage/",
+  "employees": 500,
+  "country": "United States",
+  "city": "Fort Lauderdale",
+  "founders": [
+   {
+    "name": "Max Slyusarchuk",
+    "linkedin": "https://www.linkedin.com/in/max-slyusarchuk-a3352a56/"
+   }
+  ]
+ },
+ {
+  "id": "Q286774",
+  "name": "ABBYY",
+  "industry": "software",
+  "about": "International software company",
+  "website": "https://www.abbyy.com/",
+  "linkedin": "https://www.linkedin.com/company/abbyy/",
+  "employees": 500,
+  "country": "United States",
+  "city": "Milpitas",
+  "founders": [
+   {
+    "name": "David Yang",
+    "linkedin": "https://www.linkedin.com/in/david-yang-ph-d-4bb4025/"
+   }
+  ]
+ },
+ {
+  "id": "Q342813",
+  "name": "Acronis",
+  "industry": "software",
+  "about": "Swiss technology company specializing in backup and disaster recovery software and services",
+  "website": "https://www.acronis.com/",
+  "linkedin": "https://www.linkedin.com/company/acronis/",
+  "employees": 2000,
+  "country": "Switzerland",
+  "city": "Schaffhausen",
+  "founders": [
+   {
+    "name": "Serg Bell",
+    "linkedin": "https://www.linkedin.com/in/sergbell/"
+   }
+  ]
+ },
+ {
+  "id": "Q112228127",
+  "name": "Airwallex",
+  "industry": "finance",
+  "about": "Grow your business faster with Airwallex - global business accounts, high speed transfers, multi-currency cards, online payments, embedded finance, and more.",
+  "website": "http://www.airwallex.com/",
+  "linkedin": "https://www.linkedin.com/company/airwallex/",
+  "employees": 2300,
+  "country": "Australia",
+  "city": "San Francisco",
+  "founders": [
+   {
+    "name": "Jack Zhang",
+    "linkedin": "https://www.linkedin.com/in/jack-zhang-05200222/"
+   },
+   {
+    "name": "Max Li"
+   },
+   {
+    "name": "Lucy Liu"
+   }
+  ]
+ },
+ {
+  "id": "Q141806343",
+  "name": "Bahwan CyberTek",
+  "industry": "software",
+  "about": "Indian technology company founded in 1999",
+  "website": "https://www.bahwancybertek.com/",
+  "linkedin": "https://www.linkedin.com/company/bctglobal/",
+  "employees": 5400,
+  "country": "India",
+  "city": "Chennai",
+  "founders": [
+   {
+    "name": "Hind Bahwan",
+    "linkedin": "https://www.linkedin.com/in/hindbahwan/"
+   }
+  ]
+ },
+ {
+  "id": "Q18350420",
+  "name": "Databricks",
+  "industry": "software",
+  "about": "American technology company",
+  "website": "http://databricks.com/",
+  "linkedin": "https://www.linkedin.com/company/databricks/",
+  "employees": 4000,
+  "country": "United States",
+  "city": "San Francisco",
+  "founders": [
+   {
+    "name": "Ali Ghodsi"
+   },
+   {
+    "name": "Ion Stoica",
+    "linkedin": "https://www.linkedin.com/in/ionstoica/"
+   },
+   {
+    "name": "Reynold Xin"
+   }
+  ]
+ },
+ {
+  "id": "Q139899542",
+  "name": "Elogic Commerce",
+  "industry": "software",
+  "about": "Estonian B2B e-commerce development and consulting agency",
+  "website": "https://elogic.co",
+  "linkedin": "https://www.linkedin.com/company/elogic-commerce/",
+  "employees": 200,
+  "country": "Estonia",
+  "city": "Tallinn",
+  "founders": [
+   {
+    "name": "Paul Okhrem",
+    "linkedin": "https://www.linkedin.com/in/paulokhrem-ecommerce/"
+   },
+   {
+    "name": "Igor Iakovliev",
+    "linkedin": "https://www.linkedin.com/in/igoriakovliev/"
+   }
+  ]
+ },
+ {
+  "id": "Q1045778",
+  "name": "Esri",
+  "industry": "software",
+  "about": "Geospatial software and SaaS company",
+  "website": "https://www.esri.com",
+  "linkedin": "https://www.linkedin.com/company/esri/",
+  "employees": 4000,
+  "country": "United States",
+  "city": "Redlands",
+  "founders": [
+   {
+    "name": "Jack Dangermond",
+    "linkedin": "https://www.linkedin.com/in/jack-dangermond-46669b11/"
+   }
+  ]
+ },
+ {
+  "id": "Q5510907",
+  "name": "Futurice",
+  "industry": "software",
+  "about": "Digital innovation and engineering company with Finnish roots",
+  "website": "http://www.futurice.com",
+  "linkedin": "https://www.linkedin.com/company/futurice/",
+  "employees": 720,
+  "country": "Finland",
+  "city": "Helsinki",
+  "founders": [
+   {
+    "name": "Tuomas Syrjänen",
+    "linkedin": "https://www.linkedin.com/in/tuomassyrjanen/"
+   }
+  ]
+ },
+ {
+  "id": "Q28456374",
+  "name": "GoldenTree Asset Management",
+  "industry": "finance",
+  "about": "American asset management firm",
+  "website": "https://www.goldentree.com",
+  "linkedin": "https://www.linkedin.com/company/goldentree-asset-management/",
+  "employees": 280,
+  "country": "United States",
+  "city": "New York City",
+  "founders": [
+   {
+    "name": "Steven Tananbaum",
+    "linkedin": "https://www.linkedin.com/in/steven-tananbaum-cfa-4aa15612/"
+   }
+  ]
+ },
+ {
+  "id": "Q5926631",
+  "name": "HubSpot",
+  "industry": "software",
+  "about": "American marketing software company",
+  "website": "http://www.hubspot.com",
+  "linkedin": "https://www.linkedin.com/company/hubspot/",
+  "employees": 8246,
+  "country": "United States",
+  "city": "Cambridge",
+  "founders": [
+   {
+    "name": "Brian Halligan"
+   },
+   {
+    "name": "Dharmesh Shah",
+    "linkedin": "https://www.linkedin.com/in/dharmesh/"
+   }
+  ]
+ },
+ {
+  "id": "Q119718658",
+  "name": "Mistral AI",
+  "industry": "software",
+  "about": "Mistral AI builds frontier open-weight models you own. Customize with Forge, deploy agents with Studio, run on-prem, your VPC, or our European sovereign cloud.",
+  "website": "https://mistral.ai/",
+  "linkedin": "https://www.linkedin.com/company/mistralai/",
+  "employees": 1000,
+  "country": "France",
+  "city": "Paris",
+  "founders": [
+   {
+    "name": "Guillaume Lample",
+    "linkedin": "https://www.linkedin.com/in/guillaume-lample-7821095b/"
+   },
+   {
+    "name": "Timothée Lacroix"
+   },
+   {
+    "name": "Arthur Mensch",
+    "linkedin": "https://www.linkedin.com/in/arthur-mensch/"
+   }
+  ]
+ },
+ {
+  "id": "Q56102498",
+  "name": "Netlify",
+  "industry": "software",
+  "about": "Start with a prompt, agent, or code. Netlify gives you everything you need to create, share, and run your app at any scale.",
+  "website": "https://www.netlify.com",
+  "linkedin": "https://www.linkedin.com/company/netlify/",
+  "employees": 200,
+  "country": "United States",
+  "city": "San Francisco",
+  "founders": [
+   {
+    "name": "Mathias Biilmann",
+    "linkedin": "https://www.linkedin.com/in/mathias-biilmann-christensen-a5a3805/"
+   },
+   {
+    "name": "Christian Bach",
+    "linkedin": "https://www.linkedin.com/in/christianbachdk/"
+   }
+  ]
+ },
+ {
+  "id": "Q16668106",
+  "name": "Odoo SA",
+  "industry": "software",
+  "about": "Belgian developer of business management software",
+  "website": "https://www.odoo.com/",
+  "linkedin": "https://www.linkedin.com/company/odoo/",
+  "employees": 6000,
+  "country": "Belgium",
+  "city": "Ramillies",
+  "founders": [
+   {
+    "name": "Fabien Pinckaers",
+    "linkedin": "https://www.linkedin.com/in/fpodoo/"
+   }
+  ]
+ },
+ {
+  "id": "Q120967838",
+  "name": "Paysend",
+  "industry": "fintech",
+  "about": "Holistic payments infrastructure for the businesses operating worldwide and the millions sending money home.",
+  "website": "https://paysend.com/",
+  "linkedin": "https://www.linkedin.com/company/paysend/",
+  "employees": 436,
+  "country": "United Kingdom",
+  "city": "London",
+  "founders": [
+   {
+    "name": "Abdul Abdulkerimov",
+    "linkedin": "https://www.linkedin.com/in/abdul-abdulkerimov/"
+   },
+   {
+    "name": "Ronald Millar",
+    "linkedin": "https://www.linkedin.com/in/ronald-millar-98466916/"
+   }
+  ]
+ },
+ {
+  "id": "Q11888907",
+  "name": "Pinja Digital",
+  "industry": "software",
+  "about": "AI-powered SaaS for supply chain, production, and sustainability. Operate profitably, deliver reliably, grow sustainably. 30+ years deep industry expertise",
+  "website": "https://pinja.com/",
+  "linkedin": "https://www.linkedin.com/company/pinja-group/",
+  "employees": 500,
+  "country": "Finland",
+  "city": "Lutakko",
+  "founders": [
+   {
+    "name": "Timo Akselin",
+    "linkedin": "https://www.linkedin.com/in/timo-akselin-94733426/"
+   }
+  ]
+ },
+ {
+  "id": "Q2990586",
+  "name": "Rackspace Technology",
+  "industry": "software",
+  "about": "American managed cloud computing company",
+  "website": "https://www.rackspace.com/",
+  "linkedin": "https://www.linkedin.com/company/rackspace-technology/",
+  "employees": 4852,
+  "country": "United States",
+  "city": "San Antonio",
+  "founders": [
+   {
+    "name": "Richard Yoo",
+    "linkedin": "https://www.linkedin.com/in/richardkyoo/"
+   }
+  ]
+ },
+ {
+  "id": "Q140315597",
+  "name": "Reflection AI",
+  "industry": "software",
+  "about": "American artificial intelligence company developing open-weight foundation models",
+  "website": "https://reflection.ai/",
+  "linkedin": "https://www.linkedin.com/company/reflectionai/",
+  "employees": 320,
+  "country": "United States",
+  "city": "Brooklyn",
+  "founders": [
+   {
+    "name": "Ioannis Antonoglou"
+   },
+   {
+    "name": "Misha Laskin",
+    "linkedin": "https://www.linkedin.com/in/mishalaskin/"
+   }
+  ]
+ },
+ {
+  "id": "Q41567950",
+  "name": "Seyfor",
+  "industry": "software",
+  "about": "Czech software company",
+  "website": "https://www.seyfor.com/",
+  "linkedin": "https://www.linkedin.com/company/seyfor-as/",
+  "employees": 2046,
+  "country": "Czech Republic",
+  "city": "Brno",
+  "founders": [
+   {
+    "name": "Martin Cígler",
+    "linkedin": "https://www.linkedin.com/in/cigler/"
+   }
+  ]
+ },
+ {
+  "id": "Q17538813",
+  "name": "Similarweb",
+  "industry": "software",
+  "about": "Provider of website rankings and analytics",
+  "website": "https://www.similarweb.com/",
+  "linkedin": "https://www.linkedin.com/company/similarweb/",
+  "employees": 1017,
+  "country": "United States",
+  "city": "Givatayim",
+  "founders": [
+   {
+    "name": "Or Offer",
+    "linkedin": "https://www.linkedin.com/in/oroffer/"
+   }
+  ]
+ },
+ {
+  "id": "Q22078063",
+  "name": "Snowflake Inc.",
+  "industry": "software",
+  "about": "Cloud-based data-warehousing company",
+  "website": "https://www.snowflake.com",
+  "linkedin": "https://www.linkedin.com/company/snowflake-computing/",
+  "employees": 1400,
+  "country": "United States",
+  "city": "San Mateo",
+  "founders": [
+   {
+    "name": "Benoît Dageville",
+    "linkedin": "https://www.linkedin.com/in/benoit-dageville-3011845/"
+   }
+  ]
+ },
+ {
+  "id": "Q106371968",
+  "name": "Softjourn",
+  "industry": "software",
+  "about": "Software development company",
+  "website": "https://softjourn.com/",
+  "linkedin": "https://www.linkedin.com/company/softjourn-inc/",
+  "employees": 300,
+  "country": "United States",
+  "city": "Fremont",
+  "founders": [
+   {
+    "name": "Emmy Gengler",
+    "linkedin": "https://www.linkedin.com/in/emmygengler/"
+   },
+   {
+    "name": "Jeff Kreuser",
+    "linkedin": "https://www.linkedin.com/in/jeffrey-m-kreuser-3b3036108/"
+   }
+  ]
+ },
+ {
+  "id": "Q113576130",
+  "name": "Stonepeak",
+  "industry": "finance",
+  "about": "We invest in the infrastructure that powers homes, secures jobs and underpins our daily lives.",
+  "website": "https://stonepeak.com/",
+  "linkedin": "https://www.linkedin.com/company/stonepeakpartners/",
+  "employees": 360,
+  "country": "United States",
+  "city": "New York City",
+  "founders": [
+   {
+    "name": "Michael Dorrell",
+    "linkedin": "https://www.linkedin.com/in/michael-dorrell-7044455b/"
+   }
+  ]
+ },
+ {
+  "id": "Q1192211",
+  "name": "Strategy",
+  "industry": "software",
+  "about": "American technology company",
+  "website": "https://www.microstrategy.com/",
+  "linkedin": "https://www.linkedin.com/company/3643/",
+  "employees": 1539,
+  "country": "United States",
+  "city": "Tysons",
+  "founders": [
+   {
+    "name": "Michael J. Saylor",
+    "linkedin": "https://www.linkedin.com/in/mjsaylor/"
+   },
+   {
+    "name": "Sanju Bansal"
+   }
+  ]
+ },
+ {
+  "id": "Q7624104",
+  "name": "Stripe",
+  "industry": "fintech",
+  "about": "Irish-American payment technology company",
+  "website": "https://stripe.com/",
+  "linkedin": "https://www.linkedin.com/company/stripe/",
+  "employees": 8000,
+  "country": "United States",
+  "city": "San Francisco",
+  "founders": [
+   {
+    "name": "Patrick Collison",
+    "linkedin": "https://www.linkedin.com/in/patrickcollison/"
+   },
+   {
+    "name": "John Collison",
+    "linkedin": "https://www.linkedin.com/in/johnbcollison/"
+   }
+  ]
+ },
+ {
+  "id": "Q6658155",
+  "name": "Text",
+  "industry": "software",
+  "about": "AI customer service software company",
+  "website": "https://investor.text.com/",
+  "linkedin": "https://www.linkedin.com/company/text/",
+  "employees": 268,
+  "country": "Poland",
+  "city": "Wrocław",
+  "founders": [
+   {
+    "name": "Mariusz Ciepły",
+    "linkedin": "https://www.linkedin.com/in/mariuszcieply/"
+   }
+  ]
+ },
+ {
+  "id": "Q113381618",
+  "name": "WhiteBIT",
+  "industry": "finance",
+  "about": "International company that develops products for digital asset management",
+  "website": "https://whitebit.com/",
+  "linkedin": "https://www.linkedin.com/company/whitebit/",
+  "employees": 1300,
+  "country": "Lithuania",
+  "city": "Vilnius",
+  "founders": [
+   {
+    "name": "Volodymyr Nosov",
+    "linkedin": "https://www.linkedin.com/in/volodymyr-nosov-600103241/"
+   }
+  ]
+ },
+ {
+  "id": "Q1367937",
+  "name": "Wolfram Research",
+  "industry": "software",
+  "about": "American software company",
+  "website": "https://www.wolfram.com/",
+  "linkedin": "https://www.linkedin.com/company/wolfram-research/",
+  "employees": 400,
+  "country": "United States",
+  "city": "Champaign",
+  "founders": [
+   {
+    "name": "Stephen Wolfram",
+    "linkedin": "https://www.linkedin.com/in/stephenwolfram/"
+   },
+   {
+    "name": "Theodore Gray"
+   }
+  ]
+ },
+ {
+  "id": "Q2299611",
+  "name": "Yelp",
+  "industry": "software",
+  "about": "American company directory service and online review forum",
+  "website": "https://www.yelp.com/",
+  "linkedin": "https://www.linkedin.com/company/yelp-com/",
+  "employees": 4350,
+  "country": "United States",
+  "city": "140 New Montgomery",
+  "founders": [
+   {
+    "name": "Jeremy Stoppelman",
+    "linkedin": "https://www.linkedin.com/in/jeremystoppelman/"
+   },
+   {
+    "name": "Russel Simmons"
+   }
+  ]
+ },
+ {
+  "id": "Q8072594",
+  "name": "ZipRecruiter",
+  "industry": "software",
+  "about": "Online employment marketplace connecting employers and job seekers through mobile and email services.",
+  "website": "https://www.ziprecruiter.com",
+  "linkedin": "https://www.linkedin.com/company/ziprecruiter/",
+  "employees": 1000,
+  "country": "United States",
+  "city": "Santa Monica",
+  "founders": [
+   {
+    "name": "Ian Siegel",
+    "linkedin": "https://www.linkedin.com/in/iansiegel/"
+   },
+   {
+    "name": "Joe Edmonds",
+    "linkedin": "https://www.linkedin.com/in/joebedmonds/"
+   },
+   {
+    "name": "Will Redd",
+    "linkedin": "https://www.linkedin.com/in/willisredd/"
+   }
+  ]
+ },
+ {
+  "id": "Q301269",
+  "name": "Aargauische Kantonalbank",
+  "industry": "finance",
+  "about": "Swiss bank",
+  "website": "https://www.akb.ch/",
+  "linkedin": "https://www.linkedin.com/company/aargauische-kantonalbank/",
+  "employees": 676,
+  "country": "Switzerland",
+  "city": "Aarau"
+ },
+ {
+  "id": "Q4650306",
+  "name": "ABG Sundal Collier",
+  "industry": "finance",
+  "about": "Nordic investment bank",
+  "website": "https://abgsc.com",
+  "linkedin": "https://www.linkedin.com/company/abg-sundal-collier/",
+  "employees": 296,
+  "country": "Norway",
+  "city": "Oslo"
+ },
+ {
+  "id": "Q142220093",
+  "name": "Accedia",
+  "industry": "software",
+  "about": "Accedia is an AI and custom software development company, delivering engineering, data, and technology consulting.",
+  "website": "https://accedia.com/",
+  "linkedin": "https://www.linkedin.com/company/accedia/",
+  "employees": 250,
+  "country": "Bulgaria",
+  "city": "Sofia"
+ },
+ {
+  "id": "Q55858235",
+  "name": "AgileBits",
+  "industry": "software",
+  "about": "Canadian software developer",
+  "website": "https://1password.com/company/",
+  "linkedin": "https://www.linkedin.com/company/agilebits-inc/",
+  "employees": 400,
+  "country": "Canada",
+  "city": "Toronto"
+ },
+ {
+  "id": "Q125497557",
+  "name": "ALKURAIMI ISLAMIC MICROFINANCE BANK",
+  "industry": "finance",
+  "about": "Microfinance bank operating in Yemen.",
+  "website": "https://kuraimibank.com",
+  "linkedin": "https://www.linkedin.com/company/kuraimibank/",
+  "employees": 3000,
+  "country": "Yemen",
+  "city": "Ta'izz"
+ },
+ {
+  "id": "Q141711677",
+  "name": "Allianz-Țiriac Asigurări",
+  "industry": "insurance",
+  "about": "Insurance company in Romania, part of the Allianz Group",
+  "website": "https://www.allianztiriac.ro",
+  "linkedin": "https://www.linkedin.com/company/allianz-tiriac-asigurari/",
+  "employees": 816,
+  "country": "Romania",
+  "city": "Bucharest"
+ },
+ {
+  "id": "Q141753761",
+  "name": "Almato",
+  "industry": "software",
+  "about": "German software company",
+  "website": "https://www.almato.com",
+  "linkedin": "https://www.linkedin.com/company/almato-ag/",
+  "employees": 200,
+  "country": "Germany",
+  "city": "Stuttgart"
+ },
+ {
+  "id": "Q140301090",
+  "name": "Alphyn.ai",
+  "industry": "software",
+  "about": "Enterprise data infrastructure company based in the GCC",
+  "website": "https://alphyn.ai",
+  "linkedin": "https://www.linkedin.com/company/alphyn-ai/",
+  "employees": 200,
+  "country": "United Arab Emirates",
+  "city": "Emirate of Dubai"
+ },
+ {
+  "id": "Q111945406",
+  "name": "Aqua Finance Inc.",
+  "industry": "finance",
+  "about": "US based Financial Services Company",
+  "website": "https://www.aquafinance.com/",
+  "linkedin": "https://www.linkedin.com/company/aquafinanceinc/",
+  "employees": 500,
+  "country": "United States",
+  "city": ""
+ },
+ {
+  "id": "Q4782902",
+  "name": "Aquila Capital",
+  "industry": "finance",
+  "about": "Independent alternative investment management company",
+  "website": "https://www.aquila-capital.de/de/",
+  "linkedin": "https://www.linkedin.com/company/aquila-capital/",
+  "employees": 350,
+  "country": "Germany",
+  "city": "Hamburg"
+ },
+ {
+  "id": "Q56000968",
+  "name": "Araratbank",
+  "industry": "finance",
+  "about": "Armenian bank",
+  "website": "https://araratbank.am",
+  "linkedin": "https://www.linkedin.com/company/araratbankojsc/",
+  "employees": 869,
+  "country": "Armenia",
+  "city": "Yerevan"
+ },
+ {
+  "id": "Q5706430",
+  "name": "Arsys",
+  "industry": "software",
+  "about": "Spanish hosting company part of United Internet group",
+  "website": "https://www.arsys.es",
+  "linkedin": "https://www.linkedin.com/company/arsys-internet/",
+  "employees": 380,
+  "country": "Spain",
+  "city": "Logroño",
+  "founders": [
+   {
+    "name": "Nicolás Iglesias"
+   },
+   {
+    "name": "Luis Cacho Vicente"
+   }
+  ]
+ },
+ {
+  "id": "Q28206746",
+  "name": "Ascensus",
+  "industry": "finance",
+  "about": "American financial services company",
+  "website": "https://www.ascensus.com/",
+  "linkedin": "https://www.linkedin.com/company/ascensus/",
+  "employees": 5000,
+  "country": "United States",
+  "city": "Dresher"
+ },
+ {
+  "id": "Q56395801",
+  "name": "ATFX",
+  "industry": "finance",
+  "about": "Trade with ATFX, a trusted and licensed broker. Enjoy advanced tools & trade securely in Forex, Stocks, Commodities, and more, with 24/5 support.",
+  "website": "https://www.atfx.com",
+  "linkedin": "https://www.linkedin.com/company/atfx-global/",
+  "employees": 600,
+  "country": "Cyprus",
+  "city": "London",
+  "founders": [
+   {
+    "name": "Joe Li"
+   }
+  ]
+ },
+ {
+  "id": "Q2247432",
+  "name": "Avast Software",
+  "industry": "software",
+  "about": "Meet Avast, part of Gen. Discover our leadership and story — from award-winning antivirus to Avast One.",
+  "website": "https://www.avast.com/about",
+  "linkedin": "https://www.linkedin.com/company/338514/",
+  "employees": 1353,
+  "country": "Czech Republic",
+  "city": "Prague",
+  "founders": [
+   {
+    "name": "Eduard Kučera"
+   },
+   {
+    "name": "Pavel Baudiš"
+   }
+  ]
+ },
+ {
+  "id": "Q468381",
+  "name": "Avira",
+  "industry": "software",
+  "about": "Discover a range of award-winning security, privacy & performance tools for all devices • Antivirus • VPN • System Speedup • Mobile & more. Download now",
+  "website": "https://www.avira.com/",
+  "linkedin": "https://www.linkedin.com/company/avira-gmbh/",
+  "employees": 459,
+  "country": "Germany",
+  "city": "Tettnang",
+  "founders": [
+   {
+    "name": "Tjark Auerbach"
+   }
+  ]
+ },
+ {
+  "id": "Q5489161",
+  "name": "Banesco Panama",
+  "industry": "finance",
+  "about": "Panamanian financial institutions",
+  "website": "http://www.banesco.com.pa/",
+  "linkedin": "https://www.linkedin.com/company/banesco-panam-/",
+  "employees": 1309,
+  "country": "Panama",
+  "city": "Panama City",
+  "founders": [
+   {
+    "name": "Juan Carlos Escotet"
+   }
+  ]
+ },
+ {
+  "id": "Q2666775",
+  "name": "Bank Hapoalim B.M.",
+  "industry": "finance",
+  "about": "Israel’s largest bank",
+  "website": "https://www.bankhapoalim.co.il",
+  "linkedin": "https://www.linkedin.com/company/bank-hapoalim/",
+  "employees": 8800,
+  "country": "Israel",
+  "city": "Tel Aviv"
+ },
+ {
+  "id": "Q806678",
+  "name": "Bank of Cyprus",
+  "industry": "insurance",
+  "about": "Cypriot financial services company",
+  "website": "http://www.bankofcyprus.com",
+  "linkedin": "https://www.linkedin.com/company/bank-of-cyprus/",
+  "employees": 4156,
+  "country": "Cyprus",
+  "city": "Strovolos"
+ },
+ {
+  "id": "Q806702",
+  "name": "Banka Kombëtare Tregtare",
+  "industry": "finance",
+  "about": "Albanian bank",
+  "website": "http://www.bkt.com.al/",
+  "linkedin": "https://www.linkedin.com/company/bkt/",
+  "employees": 1287,
+  "country": "Albania",
+  "city": "Tirana"
+ },
+ {
+  "id": "Q806808",
+  "name": "Bankinter",
+  "industry": "finance",
+  "about": "Spanish bank headquartered in Madrid",
+  "website": "https://www.bankinter.com",
+  "linkedin": "https://www.linkedin.com/company/bankinter/",
+  "employees": 4088,
+  "country": "Spain",
+  "city": "Madrid"
+ },
+ {
+  "id": "Q115551163",
+  "name": "Barrenjoey Capital Partners",
+  "industry": "finance",
+  "about": "Australian investment bank and financial services company",
+  "website": "https://www.barrenjoey.com",
+  "linkedin": "https://www.linkedin.com/company/barrenjoey/",
+  "employees": 312,
+  "country": "Australia",
+  "city": "Sydney"
+ },
+ {
+  "id": "Q4854129",
+  "name": "BDO",
+  "industry": "finance",
+  "about": "Philippine banking company",
+  "website": "https://www.bdo.com.ph",
+  "linkedin": "https://www.linkedin.com/company/bdo-unibank/",
+  "employees": 4048,
+  "country": "Philippines",
+  "city": "Makati"
+ },
+ {
+  "id": "Q116675044",
+  "name": "Beamery",
+  "industry": "software",
+  "about": "British workforce intelligence and human capital management software company",
+  "website": "https://beamery.com/",
+  "linkedin": "https://www.linkedin.com/company/beamery/",
+  "employees": 200,
+  "country": "United Kingdom",
+  "city": "London",
+  "founders": [
+   {
+    "name": "Abakar Saidov"
+   },
+   {
+    "name": "Sultan Saidov"
+   },
+   {
+    "name": "Michael Paterson"
+   }
+  ]
+ },
+ {
+  "id": "Q1956014",
+  "name": "Belfius",
+  "industry": "finance",
+  "about": "Belgian banking chain",
+  "website": "https://www.belfius.be",
+  "linkedin": "https://www.linkedin.com/company/belfius/",
+  "employees": 7171,
+  "country": "Belgium",
+  "city": "Rogier Tower"
+ },
+ {
+  "id": "Q142029589",
+  "name": "Beyonder",
+  "industry": "software",
+  "about": "Dutch-German digital services and software company",
+  "website": "https://beyonder.eu",
+  "linkedin": "https://www.linkedin.com/company/beyondergroup/",
+  "employees": 250,
+  "country": "Germany",
+  "city": "Cologne"
+ },
+ {
+  "id": "Q795898",
+  "name": "BGL BNP Paribas",
+  "industry": "finance",
+  "about": "Luxembourgian banking institution",
+  "website": "http://www.bgl.lu/",
+  "linkedin": "https://www.linkedin.com/company/bgl-bnp-paribas/",
+  "employees": 2087,
+  "country": "Luxembourg",
+  "city": "Luxembourg"
+ },
+ {
+  "id": "Q880942",
+  "name": "Blackstone Inc.",
+  "industry": "finance",
+  "about": "American alternative investment company",
+  "website": "https://www.blackstone.com/",
+  "linkedin": "https://www.linkedin.com/company/blackstonegroup/",
+  "employees": 4735,
+  "country": "United States",
+  "city": "New York City",
+  "founders": [
+   {
+    "name": "Peter George Peterson"
+   },
+   {
+    "name": "Stephen A. Schwarzman"
+   }
+  ]
+ },
+ {
+  "id": "Q20529164",
+  "name": "Bolt",
+  "industry": "software",
+  "about": "Estonian mobility company operating ride-hailing, micromobility, car-sharing and delivery services",
+  "website": "https://bolt.eu/",
+  "linkedin": "https://www.linkedin.com/company/bolt-eu/",
+  "employees": 4206,
+  "country": "Estonia",
+  "city": "Tallinn",
+  "founders": [
+   {
+    "name": "Markus Villig"
+   }
+  ]
+ },
+ {
+  "id": "Q137916745",
+  "name": "Business Automation Limited",
+  "industry": "software",
+  "about": "Software and IT services company in Bangladesh",
+  "website": "https://ba-systems.com",
+  "linkedin": "https://www.linkedin.com/company/237098/",
+  "employees": 256,
+  "country": "Bangladesh",
+  "city": "Dhaka"
+ },
+ {
+  "id": "Q39064",
+  "name": "Canonical Ltd.",
+  "industry": "software",
+  "about": "London-based software company, developer of Ubuntu",
+  "website": "https://canonical.com",
+  "linkedin": "https://www.linkedin.com/company/canonical/",
+  "employees": 1175,
+  "country": "United Kingdom",
+  "city": "London",
+  "founders": [
+   {
+    "name": "Mark Shuttleworth"
+   }
+  ]
+ },
+ {
+  "id": "Q30252828",
+  "name": "CAS Software AG",
+  "industry": "software",
+  "about": "In recent years, CAS Software AG has become the German, market-leading innovator for customer relationship management (CRM) and configuration solutions (CPQ), serving businesses of every size, from SMEs to large enterprises.",
+  "website": "https://www.cas-software.com/",
+  "linkedin": "https://www.linkedin.com/company/cassoftware/",
+  "employees": 470,
+  "country": "Germany",
+  "city": "Karlsruhe"
+ },
+ {
+  "id": "Q783179",
+  "name": "Cattolica Assicurazioni",
+  "industry": "insurance",
+  "about": "Insurance company",
+  "website": "https://www.cattolica.it/",
+  "linkedin": "https://www.linkedin.com/company/cattolicageneraliitalia/",
+  "employees": 1692,
+  "country": "Italy",
+  "city": "Trieste",
+  "founders": [
+   {
+    "name": "Nicolò Rezzara"
+   },
+   {
+    "name": "Cesare Algranati"
+   },
+   {
+    "name": "Stanislao Medolago Albani"
+   }
+  ]
+ },
+ {
+  "id": "Q14949324",
+  "name": "Česká podnikatelská pojišťovna",
+  "industry": "insurance",
+  "about": "Czech insurance company",
+  "website": "http://www.cpp.cz",
+  "linkedin": "https://www.linkedin.com/company/-esk-podnikatelsk-poji-ovna-a-s-vienna-insurance-group/",
+  "employees": 855,
+  "country": "Czech Republic",
+  "city": "Prague"
+ },
+ {
+  "id": "Q27150197",
+  "name": "Cohesity",
+  "industry": "software",
+  "about": "Developer of AI and data security software",
+  "website": "https://www.cohesity.com/",
+  "linkedin": "https://www.linkedin.com/company/cohesity/",
+  "employees": 5800,
+  "country": "United States",
+  "city": "Santa Clara",
+  "founders": [
+   {
+    "name": "Mohit Aron"
+   }
+  ]
+ },
+ {
+  "id": "Q114599024",
+  "name": "Contino",
+  "industry": "software",
+  "about": "Contino helps large, heavily-regulated enterprises to become fast, agile and competitive",
+  "website": "https://www.contino.io/",
+  "linkedin": "https://www.linkedin.com/company/contino/",
+  "employees": 500,
+  "country": "United Kingdom",
+  "city": "London"
+ },
+ {
+  "id": "Q141350791",
+  "name": "Craigs Investment Partners",
+  "industry": "finance",
+  "about": "New Zealand wealth management and investment advisory firm",
+  "website": "https://craigsip.com",
+  "linkedin": "https://www.linkedin.com/company/craigs-investment-partners/",
+  "employees": 650,
+  "country": "New Zealand",
+  "city": "Tauranga"
+ },
+ {
+  "id": "Q141181722",
+  "name": "Creatio",
+  "industry": "software",
+  "about": "Global software company specializing in AI CRM, workflow automation and no-code development",
+  "website": "https://www.creatio.com/",
+  "linkedin": "https://www.linkedin.com/company/creatioglobal/",
+  "employees": 1000,
+  "country": "United States",
+  "city": "Boston"
+ },
+ {
+  "id": "Q3006236",
+  "name": "Crédit mutuel Arkéa",
+  "industry": "insurance",
+  "about": "French banking and insurance cooperative group",
+  "website": "https://www.cm-arkea.com/arkea/banque/assurances/j_6/fr/accueil",
+  "linkedin": "https://www.linkedin.com/company/credit-mutuel-arkea/",
+  "employees": 10000,
+  "country": "France",
+  "city": "Le Relecq-Kerhuon"
+ },
+ {
+  "id": "Q5264469",
+  "name": "D2L",
+  "industry": "software",
+  "about": "D2L builds Brightspace, a learning platform with D2L Lumi AI designed in, for universities, schools, associations, training organizations and businesses.",
+  "website": "https://www.d2l.com",
+  "linkedin": "https://www.linkedin.com/company/d2l/",
+  "employees": 800,
+  "country": "Canada",
+  "city": "Kitchener",
+  "founders": [
+   {
+    "name": "John Baker"
+   }
+  ]
+ },
+ {
+  "id": "Q4037057",
+  "name": "DataArt",
+  "industry": "software",
+  "about": "American software engineering and IT consulting company",
+  "website": "https://www.dataart.com",
+  "linkedin": "https://www.linkedin.com/company/10882/",
+  "employees": 6000,
+  "country": "United States",
+  "city": "New York City",
+  "founders": [
+   {
+    "name": "Eugene Goland"
+   }
+  ]
+ },
+ {
+  "id": "Q1151743",
+  "name": "DATEV",
+  "industry": "software",
+  "about": "Data and software company in Germany",
+  "website": "https://www.datev.de/",
+  "linkedin": "https://www.linkedin.com/company/datev-eg/",
+  "employees": 8013,
+  "country": "Germany",
+  "city": "Nuremberg"
+ },
+ {
+  "id": "Q1183542",
+  "name": "Dekabank Deutsche Girozentrale",
+  "industry": "finance",
+  "about": "Systematic internaliser",
+  "website": "https://www.deka.de/deka-gruppe",
+  "linkedin": "https://www.linkedin.com/company/dekabank/",
+  "employees": 5727,
+  "country": "Germany",
+  "city": "Frankfurt"
+ },
+ {
+  "id": "Q5254843",
+  "name": "Deltek",
+  "industry": "software",
+  "about": "American enterprise resource planning (ERP) software company for project-based businesses",
+  "website": "https://www.deltek.com/",
+  "linkedin": "https://www.linkedin.com/company/deltek/",
+  "employees": 3686,
+  "country": "United States",
+  "city": "Herndon"
+ },
+ {
+  "id": "Q157852",
+  "name": "Deutsche Börse",
+  "industry": "finance",
+  "about": "Financial services company of Germany",
+  "website": "https://www.deutsche-boerse.com",
+  "linkedin": "https://www.linkedin.com/company/deutscheboerse/",
+  "employees": 7238,
+  "country": "Germany",
+  "city": "Eschborn"
+ },
+ {
+  "id": "Q141672081",
+  "name": "Deutsche InfraSoft GmbH",
+  "industry": "software",
+  "about": "German company for infrastructure data and services",
+  "website": "https://deutsche-infrasoft.de/",
+  "linkedin": "https://www.linkedin.com/company/deutsche-infrasoft/",
+  "employees": 210,
+  "country": "Germany",
+  "city": "Berlin"
+ },
+ {
+  "id": "Q1203255",
+  "name": "Deutsche Kreditbank",
+  "industry": "finance",
+  "about": "Branchless direct bank owned by the Bayerische Landesbank",
+  "website": "https://www.dkb.de",
+  "linkedin": "https://www.linkedin.com/company/dkb/",
+  "employees": 3731,
+  "country": "Germany",
+  "city": "Berlin"
+ },
+ {
+  "id": "Q127868951",
+  "name": "Disy Informationssysteme",
+  "industry": "software",
+  "about": "German manufacturer of municipal software",
+  "website": "https://www.disy.net/de/",
+  "linkedin": "https://www.linkedin.com/company/disy/",
+  "employees": 200,
+  "country": "Germany",
+  "city": "Karlsruhe"
+ },
+ {
+  "id": "Q115707547",
+  "name": "Doxis",
+  "industry": "software",
+  "about": "Software vendors for Enterprise Content Management (ECM) and Document Management (DMS)",
+  "website": "https://www.doxis.com/",
+  "linkedin": "https://www.linkedin.com/company/SERGroup/",
+  "employees": 950,
+  "country": "Germany",
+  "city": "Bonn"
+ },
+ {
+  "id": "Q3041201",
+  "name": "Dunav osiguranje",
+  "industry": "insurance",
+  "about": "Serbian insurance company",
+  "website": "https://www.dunav.com/",
+  "linkedin": "https://www.linkedin.com/company/kompanija-dunav-osiguranje-ado/",
+  "employees": 3611,
+  "country": "Serbia",
+  "city": "Belgrade"
+ },
+ {
+  "id": "Q28605484",
+  "name": "Dynamic Yield",
+  "industry": "software",
+  "about": "Israeli multinational Internet and technology corporation",
+  "website": "https://www.dynamicyield.com/",
+  "linkedin": "https://www.linkedin.com/company/dynamic-yield/",
+  "employees": 350,
+  "country": "Israel",
+  "city": "New York City",
+  "founders": [
+   {
+    "name": "Liad Agmon"
+   },
+   {
+    "name": "Omri Mendellevich"
+   }
+  ]
+ },
+ {
+  "id": "Q142340439",
+  "name": "EBCONT",
+  "industry": "software",
+  "about": "Austrian IT group",
+  "website": "https://www.ebcont.com",
+  "linkedin": "https://www.linkedin.com/company/ebcont-it/",
+  "employees": 690,
+  "country": "Austria",
+  "city": "Vienna"
+ },
+ {
+  "id": "Q126912969",
+  "name": "Educators Credit Union",
+  "industry": "finance",
+  "about": "Credit union based in Mount Pleasant, Wisconsin, United States",
+  "website": "https://www.ecu.com/",
+  "linkedin": "https://www.linkedin.com/company/educators-credit-union/",
+  "employees": 512,
+  "country": "United States",
+  "city": "Mount Pleasant"
+ },
+ {
+  "id": "Q56281370",
+  "name": "Elephant Insurance",
+  "industry": "insurance",
+  "about": "Get insurance from a selected 2027 Forbes America’s Best Car Insurance Company. Elephant offers home and car insurance coverages and discounts for savings.",
+  "website": "https://www.elephant.com",
+  "linkedin": "https://www.linkedin.com/company/elephant-insurance/",
+  "employees": 400,
+  "country": "United States",
+  "city": "Richmond"
+ },
+ {
+  "id": "Q9254522",
+  "name": "Ergo Hestia",
+  "industry": "insurance",
+  "about": "Polish insurance company with headquarters in Sopot, operating since 1991.",
+  "website": "http://www.ergohestia.pl",
+  "linkedin": "https://www.linkedin.com/company/ergo-hestia/",
+  "employees": 3000,
+  "country": "Poland",
+  "city": "Sopot"
+ },
+ {
+  "id": "Q817209",
+  "name": "ESET",
+  "industry": "software",
+  "about": "Slovak internet security company",
+  "website": "https://www.eset.com/",
+  "linkedin": "https://www.linkedin.com/company/eset/",
+  "employees": 1000,
+  "country": "Slovakia",
+  "city": "Bratislava",
+  "founders": [
+   {
+    "name": "Rudolf Hrubý"
+   },
+   {
+    "name": "Peter Paško"
+   },
+   {
+    "name": "Miroslav Trnka"
+   }
+  ]
+ },
+ {
+  "id": "Q842108",
+  "name": "Euronext",
+  "industry": "finance",
+  "about": "Pan-European bourse",
+  "website": "https://www.euronext.com/",
+  "linkedin": "https://www.linkedin.com/company/euronext/",
+  "employees": 2860,
+  "country": "Netherlands",
+  "city": "place des Reflets"
+ },
+ {
+  "id": "Q58196677",
+  "name": "Eurowag",
+  "industry": "finance",
+  "about": "Manage fuel cards, tolls, fleet operations, bills and invoices in one connected platform. Track vehicles, control costs and stay compliant.",
+  "website": "https://www.eurowag.com/",
+  "linkedin": "https://www.linkedin.com/company/eurowag/",
+  "employees": 1978,
+  "country": "Czech Republic",
+  "city": "Prague"
+ },
+ {
+  "id": "Q652369",
+  "name": "Exact",
+  "industry": "software",
+  "about": "Dutch business software company",
+  "website": "https://www.exact.com/",
+  "linkedin": "https://www.linkedin.com/company/exact/",
+  "employees": 1600,
+  "country": "Netherlands",
+  "city": "Delft"
+ },
+ {
+  "id": "Q25430402",
+  "name": "Falkor AS",
+  "industry": "software",
+  "about": "Falkor helps industrial companies to drive productivity and growth through transformative technologies and deep industry expertise.",
+  "website": "https://falkor.com/",
+  "linkedin": "https://www.linkedin.com/company/falkor/",
+  "employees": 489,
+  "country": "Norway",
+  "city": "Fornebu"
+ },
+ {
+  "id": "Q621096",
+  "name": "Fannie Mae",
+  "industry": "finance",
+  "about": "Government-backed financial services company",
+  "website": "https://www.fanniemae.com/",
+  "linkedin": "https://www.linkedin.com/company/fannie-mae-corporation_19722/",
+  "employees": 7700,
+  "country": "United States",
+  "city": "Northwest"
+ },
+ {
+  "id": "Q23786362",
+  "name": "Federal Information Technology Centre",
+  "industry": "software",
+  "about": "German central IT service provider for the federal government",
+  "website": "https://www.itzbund.de/",
+  "linkedin": "https://www.linkedin.com/company/itzbund/",
+  "employees": 3913,
+  "country": "Germany",
+  "city": "Bonn"
+ },
+ {
+  "id": "Q135039239",
+  "name": "First Focus",
+  "industry": "software",
+  "about": "Managed IT services provider for Australian and New Zealand mid-market businesses.",
+  "website": "https://www.firstfocus.com.au",
+  "linkedin": "https://www.linkedin.com/company/first-focus-it/",
+  "employees": 320,
+  "country": "Australia",
+  "city": "Sydney"
+ },
+ {
+  "id": "Q4341156",
+  "name": "First Ukrainian International Bank",
+  "industry": "finance",
+  "about": "Ukrainian International Bank",
+  "website": "https://www.pumb.ua/",
+  "linkedin": "https://www.linkedin.com/company/first-ukrainian-international-bank/",
+  "employees": 3872,
+  "country": "Ukraine",
+  "city": "Kyiv"
+ },
+ {
+  "id": "Q2912801",
+  "name": "Forex",
+  "industry": "finance",
+  "about": "Currency online. Buy and order currency online or in store. Apply for a FOREX Credit Card with no currency surcharge and send money abroad in store.",
+  "website": "https://www.forex.se/en",
+  "linkedin": "https://www.linkedin.com/company/forex-ab/",
+  "employees": 334,
+  "country": "Sweden",
+  "city": "Stockholm",
+  "founders": [
+   {
+    "name": "Rolf Friberg"
+   }
+  ]
+ },
+ {
+  "id": "Q1336498",
+  "name": "ForteBank",
+  "industry": "finance",
+  "about": "Kazakhstan private bank",
+  "website": "http://forte.kz",
+  "linkedin": "https://www.linkedin.com/company/fortebank/",
+  "employees": 3492,
+  "country": "Kazakhstan",
+  "city": "Almaty"
+ },
+ {
+  "id": "Q108044578",
+  "name": "Freeway Insurance",
+  "industry": "insurance",
+  "about": "American insurance agency",
+  "website": "https://www.freewayinsurance.com",
+  "linkedin": "https://www.linkedin.com/company/freeway-insurance/",
+  "employees": 2000,
+  "country": "United States",
+  "city": "Huntington Beach"
+ },
+ {
+  "id": "Q135948720",
+  "name": "Future Standard",
+  "industry": "finance",
+  "about": "Future Standard is a global alternative asset manager serving institutional and private wealth clients across private equity, credit, real estate and infrastructure.",
+  "website": "https://www.futurestandard.com",
+  "linkedin": "https://www.linkedin.com/company/futurestandardfs/",
+  "employees": 600,
+  "country": "Pennsylvania",
+  "city": "Philadelphia",
+  "founders": [
+   {
+    "name": "David J. Adelman"
+   }
+  ]
+ },
+ {
+  "id": "Q681157",
+  "name": "G Data CyberDefense",
+  "industry": "software",
+  "about": "German multinational cybersecurity and anti-virus provider",
+  "website": "https://www.gdata.de/en",
+  "linkedin": "https://www.linkedin.com/company/g-data-cyberdefense/",
+  "employees": 500,
+  "country": "Germany",
+  "city": "Bochum"
+ },
+ {
+  "id": "Q322962",
+  "name": "Garanti BBVA",
+  "industry": "finance",
+  "about": "Turkish foreign capital private sector bank",
+  "website": "https://www.garantibbva.com.tr/",
+  "linkedin": "https://www.linkedin.com/company/garanti-bbva/",
+  "employees": 209,
+  "country": "Turkey",
+  "city": "Istanbul"
+ },
+ {
+  "id": "Q677085",
+  "name": "Gen Digital",
+  "industry": "software",
+  "about": "Gen is a global leader in cybersecurity. Explore our trusted consumer brands including Norton, Avast, LifeLock, MoneyLion, Avira, AVG, ReputationDefender, and CCleaner.",
+  "website": "https://www.gendigital.com/",
+  "linkedin": "https://www.linkedin.com/company/gen-digital/",
+  "employees": 3659,
+  "country": "United States",
+  "city": "Tempe",
+  "founders": [
+   {
+    "name": "Gary Hendrix"
+   }
+  ]
+ },
+ {
+  "id": "Q5531757",
+  "name": "General Catalyst",
+  "industry": "finance",
+  "about": "General Catalyst is a global investment and transformation company that partners with the world’s most ambitious entrepreneurs to drive resilience and applied AI.",
+  "website": "https://www.generalcatalyst.com/",
+  "linkedin": "https://www.linkedin.com/company/general-catalyst/",
+  "employees": 200,
+  "country": "United States",
+  "city": "Cambridge"
+ },
+ {
+  "id": "Q318616",
+  "name": "Generali Deutschland",
+  "industry": "insurance",
+  "about": "German insurance company",
+  "website": "https://www.generali.de/",
+  "linkedin": "https://www.linkedin.com/company/generali-deutschland-ag/",
+  "employees": 9182,
+  "country": "Germany",
+  "city": "Munich"
+ },
+ {
+  "id": "Q136085353",
+  "name": "Greenly",
+  "industry": "software",
+  "about": "French company specializing in carbon accounting software",
+  "website": "https://greenly.earth",
+  "linkedin": "https://www.linkedin.com/company/greenly-solution/",
+  "employees": 250,
+  "country": "France",
+  "city": "Paris",
+  "founders": [
+   {
+    "name": "Alexis Normand"
+   },
+   {
+    "name": "Arnaud Delubac"
+   },
+   {
+    "name": "Matthieu Vegreville"
+   }
+  ]
+ },
+ {
+  "id": "Q140772884",
+  "name": "Grid Dynamics Holdings",
+  "industry": "software",
+  "about": "Global provider of AI, engineering, and technology consulting services",
+  "website": "https://www.griddynamics.com/",
+  "linkedin": "https://www.linkedin.com/company/grid-dynamics/",
+  "employees": 4838,
+  "country": "United States",
+  "city": "San Ramon"
+ },
+ {
+  "id": "Q20926425",
+  "name": "HackerRank",
+  "industry": "software",
+  "about": "HackerRank is the market-leading coding test and interview solution for hiring developers. Start hiring at the pace of innovation!",
+  "website": "https://www.hackerrank.com",
+  "linkedin": "https://www.linkedin.com/company/hackerrank/",
+  "employees": 250,
+  "country": "United States",
+  "city": "Cupertino"
+ },
+ {
+  "id": "Q123509944",
+  "name": "Harness Inc.",
+  "industry": "software",
+  "about": "Software Development Company",
+  "website": "https://www.harness.io/",
+  "linkedin": "https://www.linkedin.com/company/harnessinc/",
+  "employees": 1200,
+  "country": "United States",
+  "city": "San Francisco"
+ },
+ {
+  "id": "Q683328",
+  "name": "Helsana",
+  "industry": "insurance",
+  "about": "Helsana AG, headquartered in Dübendorf, is a major Swiss health insurance company.",
+  "website": "https://www.helsana.ch/",
+  "linkedin": "https://www.linkedin.com/company/helsana-versicherungen-ag/",
+  "employees": 3439,
+  "country": "Switzerland",
+  "city": "Dübendorf"
+ },
+ {
+  "id": "Q1410137",
+  "name": "Houlihan Lokey",
+  "industry": "finance",
+  "about": "American multinational investment bank and financial services company",
+  "website": "https://www.hl.com/",
+  "linkedin": "https://www.linkedin.com/company/houlihan-lokey/",
+  "employees": 2700,
+  "country": "United States",
+  "city": "Los Angeles"
+ },
+ {
+  "id": "Q138789659",
+  "name": "iboss",
+  "industry": "software",
+  "about": "American cybersecurity company providing a cloud-native SASE platform",
+  "website": "https://www.iboss.com/",
+  "linkedin": "https://www.linkedin.com/company/iboss/",
+  "employees": 375,
+  "country": "United States",
+  "city": "Boston",
+  "founders": [
+   {
+    "name": "Paul Martini"
+   },
+   {
+    "name": "Peter Martini"
+   }
+  ]
+ },
+ {
+  "id": "Q16920292",
+  "name": "IMC Financial Markets",
+  "industry": "finance",
+  "about": "IMC is where the brightest minds in trading, technology, and quant research come together to solve the industry’s greatest challenges. Explore careers with us.",
+  "website": "https://www.imc.com",
+  "linkedin": "https://www.linkedin.com/company/imc-financial-markets/",
+  "employees": 1300,
+  "country": "United States",
+  "city": "Amsterdam"
+ },
+ {
+  "id": "Q1410383",
+  "name": "ING Bank Śląski",
+  "industry": "finance",
+  "about": "Polish universal bank",
+  "website": "https://ing.pl",
+  "linkedin": "https://www.linkedin.com/company/ingpolska/",
+  "employees": 7215,
+  "country": "Poland",
+  "city": "Katowice"
+ },
+ {
+  "id": "Q17070747",
+  "name": "Innofactor",
+  "industry": "software",
+  "about": "Innofactor innovates to make the world work better. We help our customers digitalize their operations by leveraging cloud technology and AI.",
+  "website": "http://www.innofactor.com",
+  "linkedin": "https://www.linkedin.com/company/innofactor-plc/",
+  "employees": 600,
+  "country": "Finland",
+  "city": "Espoo",
+  "founders": [
+   {
+    "name": "Risto Linturi"
+   },
+   {
+    "name": "Sami Ensio"
+   }
+  ]
+ },
+ {
+  "id": "Q97442306",
+  "name": "inovex",
+  "industry": "software",
+  "about": "IT project center in in Karlsruhe, Pforzheim, Stuttgart, Munich, Cologne and Hamburg",
+  "website": "https://www.inovex.de",
+  "linkedin": "https://www.linkedin.com/company/inovex/",
+  "employees": 450,
+  "country": "Germany",
+  "city": ""
+ },
+ {
+  "id": "Q134958123",
+  "name": "Instinctools",
+  "industry": "software",
+  "about": "Software development and IT consulting company headquartered in Potomac, Maryland",
+  "website": "https://www.instinctools.com/",
+  "linkedin": "https://www.linkedin.com/company/instinctoolscompany/",
+  "employees": 400,
+  "country": "United States",
+  "city": "Potomac",
+  "founders": [
+   {
+    "name": "Alexey Spas"
+   }
+  ]
+ },
+ {
+  "id": "Q2883404",
+  "name": "International Bank in Luxembourg",
+  "industry": "finance",
+  "about": "Luxembourgian banking institution",
+  "website": "http://www.bil.com",
+  "linkedin": "https://www.linkedin.com/company/banque-internationale-luxembourg-bil-/",
+  "employees": 1929,
+  "country": "Luxembourg",
+  "city": "Luxembourg"
+ },
+ {
+  "id": "Q41230",
+  "name": "Islamic Development Bank",
+  "industry": "finance",
+  "about": "Multilateral development financing institution located in Jeddah, Saudi Arabia",
+  "website": "http://www.isdb.org/",
+  "linkedin": "https://www.linkedin.com/company/islamic-development-bank/",
+  "employees": 932,
+  "country": "Saudi Arabia",
+  "city": "Jeddah"
+ },
+ {
+  "id": "Q142212634",
+  "name": "Jedox GmbH",
+  "industry": "software",
+  "about": "Make stronger plans, adapt faster, and engage every team in your strategy with AI planning and performance management built for Finance.",
+  "website": "https://www.jedox.com/",
+  "linkedin": "https://www.linkedin.com/company/jedox/",
+  "employees": 300,
+  "country": "Germany",
+  "city": "Freiburg im Breisgau"
+ },
+ {
+  "id": "Q136672",
+  "name": "Jyske Bank",
+  "industry": "finance",
+  "about": "Danish bank",
+  "website": "http://www.jyskebank.dk/",
+  "linkedin": "https://www.linkedin.com/company/jyske-bank/",
+  "employees": 4000,
+  "country": "Denmark",
+  "city": "Silkeborg"
+ },
+ {
+  "id": "Q142066037",
+  "name": "K3 Advisory Group",
+  "industry": "finance",
+  "about": "A multi-disciplinary professional services firm that provides integrated advisory, corporate finance, restructuring, tax, technology, and wealth management services to small and medium-sized enterprises (SMEs), investors, and private clients.",
+  "website": "https://k3advisorygroup.com/",
+  "linkedin": "https://www.linkedin.com/company/k3-capital-group/",
+  "employees": 1200,
+  "country": "United Kingdom",
+  "city": "Manchester"
+ },
+ {
+  "id": "Q138464362",
+  "name": "Kanda Software",
+  "industry": "software",
+  "about": "U.S. custom software development company",
+  "website": "https://www.kandasoft.com/",
+  "linkedin": "https://www.linkedin.com/company/kanda-software/",
+  "employees": 850,
+  "country": "United States",
+  "city": "Newton"
+ },
+ {
+  "id": "Q6366720",
+  "name": "Kapital Bank",
+  "industry": "finance",
+  "about": "Commerical bank in Azerbaijan",
+  "website": "http://www.kapitalbank.az/",
+  "linkedin": "https://www.linkedin.com/company/kapital-bank-ojsc/",
+  "employees": 4900,
+  "country": "Azerbaijan",
+  "city": "Azerbaijan"
+ },
+ {
+  "id": "Q658270",
+  "name": "KfW",
+  "industry": "finance",
+  "about": "German state-owned investment and development bank",
+  "website": "https://www.kfw.de",
+  "linkedin": "https://www.linkedin.com/company/kfw/",
+  "employees": 6700,
+  "country": "Germany",
+  "city": "Frankfurt"
+ },
+ {
+  "id": "Q106631196",
+  "name": "Klaviyo",
+  "industry": "software",
+  "about": "B2C CRM and marketing automation platform",
+  "website": "https://www.klaviyo.com",
+  "linkedin": "https://www.linkedin.com/company/klaviyo/",
+  "employees": 2368,
+  "country": "United States",
+  "city": "Massachusetts"
+ },
+ {
+  "id": "Q109438507",
+  "name": "KMS Technology",
+  "industry": "software",
+  "about": "American software engineering company",
+  "website": "https://kms-technology.com/",
+  "linkedin": "https://www.linkedin.com/company/kms-technology/",
+  "employees": 1300,
+  "country": "United States",
+  "city": "Atlanta"
+ },
+ {
+  "id": "Q1541079",
+  "name": "Komerční banka",
+  "industry": "finance",
+  "about": "Czech bank",
+  "website": "https://www.kb.cz/",
+  "linkedin": "https://www.linkedin.com/company/komercni-banka/",
+  "employees": 7456,
+  "country": "Czech Republic",
+  "city": "Prague"
+ },
+ {
+  "id": "Q96129121",
+  "name": "Kooperativa poisťovňa",
+  "industry": "insurance",
+  "about": "Slovak insurance company",
+  "website": "https://kooperativa.sk/",
+  "linkedin": "https://www.linkedin.com/company/kooperativa-poistovna/",
+  "employees": 1500,
+  "country": "Slovakia",
+  "city": "Bratislava"
+ },
+ {
+  "id": "Q16742113",
+  "name": "Kooperativa pojišťovna",
+  "industry": "insurance",
+  "about": "Czech insurance company",
+  "website": "https://www.koop.cz",
+  "linkedin": "https://www.linkedin.com/company/kooperativa/",
+  "employees": 3959,
+  "country": "Czech Republic",
+  "city": "Prague"
+ },
+ {
+  "id": "Q5139377",
+  "name": "Kutxabank",
+  "industry": "finance",
+  "about": "Spanish bank",
+  "website": "https://portal.kutxabank.es/",
+  "linkedin": "https://www.linkedin.com/company/kutxabank/",
+  "employees": 3369,
+  "country": "Spain",
+  "city": "Bilbao"
+ },
+ {
+  "id": "Q637440",
+  "name": "Lazard",
+  "industry": "finance",
+  "about": "Global financial advisory, private capital advisory, and asset management firm",
+  "website": "https://www.lazard.com/",
+  "linkedin": "https://www.linkedin.com/company/lazard/",
+  "employees": 3291,
+  "country": "United States",
+  "city": "New York City",
+  "founders": [
+   {
+    "name": "Alexandre Lazard"
+   },
+   {
+    "name": "Élie Lazard"
+   },
+   {
+    "name": "Simon Lazard"
+   }
+  ]
+ },
+ {
+  "id": "Q135263638",
+  "name": "Levitate",
+  "industry": "software",
+  "about": "American relationship marketing software company",
+  "website": "https://levitate.ai",
+  "linkedin": "https://www.linkedin.com/company/real-magic/",
+  "employees": 200,
+  "country": "United States",
+  "city": "Raleigh",
+  "founders": [
+   {
+    "name": "Jesse Lipson"
+   }
+  ]
+ },
+ {
+  "id": "Q223127",
+  "name": "Logitech",
+  "industry": "software",
+  "about": "Swiss global provider of peripherals",
+  "website": "https://www.logitech.com/",
+  "linkedin": "https://www.linkedin.com/company/logitech/",
+  "employees": 7300,
+  "country": "Switzerland",
+  "city": "Lausanne",
+  "founders": [
+   {
+    "name": "Daniel Borel"
+   },
+   {
+    "name": "Pierluigi Zappacosta"
+   },
+   {
+    "name": "Giacomo Marini"
+   }
+  ]
+ },
+ {
+  "id": "Q691607",
+  "name": "Lombard Odier & Cie",
+  "industry": "finance",
+  "about": "Swiss private bank",
+  "website": "https://www.lombardodier.com",
+  "linkedin": "https://www.linkedin.com/company/lombard-odier/",
+  "employees": 2871,
+  "country": "Switzerland",
+  "city": "Geneva",
+  "founders": [
+   {
+    "name": "Henri Hentsch"
+   },
+   {
+    "name": "Jean-Gédéon Lombard"
+   }
+  ]
+ },
+ {
+  "id": "Q109567777",
+  "name": "Lusha Systems",
+  "industry": "software",
+  "about": "Israeli-founded B2B sales intelligence and data company",
+  "website": "https://www.lusha.com/",
+  "linkedin": "https://www.linkedin.com/company/lushadata/",
+  "employees": 400,
+  "country": "Israel",
+  "city": "Tel Aviv"
+ },
+ {
+  "id": "Q19831929",
+  "name": "Malwarebytes",
+  "industry": "software",
+  "about": "All-in-one cybersecurity software for all your devices. Malwarebytes provides smarter antivirus, VPN, and scam detection for you and your family.",
+  "website": "https://www.malwarebytes.com",
+  "linkedin": "https://www.linkedin.com/company/malwarebytes/",
+  "employees": 866,
+  "country": "United States",
+  "city": "Santa Clara",
+  "founders": [
+   {
+    "name": "Marcin Kleczynski"
+   }
+  ]
+ },
+ {
+  "id": "Q17068357",
+  "name": "Mapbox",
+  "industry": "software",
+  "about": "American geospatial technology company that produces tools for map designers and application developers",
+  "website": "https://www.mapbox.com/",
+  "linkedin": "https://www.linkedin.com/company/mapbox/",
+  "employees": 209,
+  "country": "United States",
+  "city": "Washington, D.C.",
+  "founders": [
+   {
+    "name": "Eric Gundersen"
+   },
+   {
+    "name": "Bonnie Bogle"
+   }
+  ]
+ },
+ {
+  "id": "Q1593349",
+  "name": "Migros Bank",
+  "industry": "finance",
+  "about": "Swiss bank",
+  "website": "https://www.migrosbank.ch",
+  "linkedin": "https://www.linkedin.com/company/migros-bank/",
+  "employees": 1366,
+  "country": "Switzerland",
+  "city": "Zurich",
+  "founders": [
+   {
+    "name": "Gottlieb Duttweiler"
+   }
+  ]
+ },
+ {
+  "id": "Q28154806",
+  "name": "MINDBODY",
+  "industry": "software",
+  "about": "American multinational software as a service corporation based in San Luis Obispo, California",
+  "website": "https://mindbodyonline.com",
+  "linkedin": "https://www.linkedin.com/company/mindbody/",
+  "employees": 1337,
+  "country": "United States",
+  "city": "San Luis Obispo"
+ },
+ {
+  "id": "Q140132041",
+  "name": "mindit.io",
+  "industry": "software",
+  "about": "AI transformation consulting firm based in Bucharest, Romania",
+  "website": "https://mindit.io",
+  "linkedin": "https://www.linkedin.com/company/mindit-io/",
+  "employees": 250,
+  "country": "Romania",
+  "city": "Bucharest"
+ },
+ {
+  "id": "Q139679427",
+  "name": "MODUS Consult",
+  "industry": "software",
+  "about": "IT-Consulting firm",
+  "website": "https://www.modusconsult.de/",
+  "linkedin": "https://www.linkedin.com/company/modus-consult/",
+  "employees": 300,
+  "country": "Germany",
+  "city": "Gütersloh"
+ },
+ {
+  "id": "Q24282966",
+  "name": "Moneta Money Bank",
+  "industry": "finance",
+  "about": "Czech bank",
+  "website": "https://www.moneta.cz/",
+  "linkedin": "https://www.linkedin.com/company/moneta-money-bank/",
+  "employees": 2433,
+  "country": "Czech Republic",
+  "city": "Prague"
+ },
+ {
+  "id": "Q4546965",
+  "name": "MongoDB Inc.",
+  "industry": "software",
+  "about": "American software company",
+  "website": "https://www.mongodb.com/",
+  "linkedin": "https://www.linkedin.com/company/mongodbinc/",
+  "employees": 5640,
+  "country": "United States",
+  "city": "New York City",
+  "founders": [
+   {
+    "name": "Eliot Horowitz"
+   }
+  ]
+ },
+ {
+  "id": "Q1958943",
+  "name": "Münchner Bank",
+  "industry": "finance",
+  "about": "German bank",
+  "website": "https://www.muenchner-bank.de",
+  "linkedin": "https://www.linkedin.com/company/muenchnerbank/",
+  "employees": 486,
+  "country": "Germany",
+  "city": "Munich"
+ },
+ {
+  "id": "Q106776298",
+  "name": "Muse Group",
+  "industry": "software",
+  "about": "Music software and education company",
+  "website": "https://mu.se/",
+  "linkedin": "https://www.linkedin.com/company/muse/",
+  "employees": 200,
+  "country": "Cyprus",
+  "city": "Limassol"
+ },
+ {
+  "id": "Q27479372",
+  "name": "N26",
+  "industry": "finance",
+  "about": "German bank",
+  "website": "https://n26.com/fr-fr",
+  "linkedin": "https://www.linkedin.com/company/n26/",
+  "employees": 1500,
+  "country": "Germany",
+  "city": "Berlin"
+ },
+ {
+  "id": "Q2883410",
+  "name": "National Bank of Algeria",
+  "industry": "finance",
+  "about": "Algerian commercial bank",
+  "website": "http://www.bna.dz/",
+  "linkedin": "https://www.linkedin.com/company/bnalgerie/",
+  "employees": 5000,
+  "country": "Algeria",
+  "city": "Algiers"
+ },
+ {
+  "id": "Q55641246",
+  "name": "Netguru",
+  "industry": "software",
+  "about": "Netguru is an AI-native software delivery partner. Since 2008, we've delivered 2,000+ projects for 1,000+ clients in 57 countries.",
+  "website": "https://www.netguru.co/",
+  "linkedin": "https://www.linkedin.com/company/netguru/",
+  "employees": 896,
+  "country": "Poland",
+  "city": "Poznań"
+ },
+ {
+  "id": "Q1481509",
+  "name": "NLB Group",
+  "industry": "finance",
+  "about": "Slovenian banking and financial services company",
+  "website": "https://www.nlb.si",
+  "linkedin": "https://www.linkedin.com/company/nlb-d-d-/",
+  "employees": 4050,
+  "country": "Slovenia",
+  "city": "Ljubljana"
+ },
+ {
+  "id": "Q561418",
+  "name": "Norddeutsche Landesbank",
+  "industry": "finance",
+  "about": "German Landesbank and one of the largest commercial banks in Germany",
+  "website": "https://www.nordlb.de/",
+  "linkedin": "https://www.linkedin.com/company/nordlb/",
+  "employees": 6427,
+  "country": "Germany",
+  "city": "Hanover"
+ },
+ {
+  "id": "Q17488861",
+  "name": "Novo Banco",
+  "industry": "finance",
+  "about": "Commercial bank based in Lisbon",
+  "website": "http://www.novobanco.pt",
+  "linkedin": "https://www.linkedin.com/company/novo-banco/",
+  "employees": 7500,
+  "country": "Portugal",
+  "city": "Campus do novobanco"
+ },
+ {
+  "id": "Q130337189",
+  "name": "Nuvemshop",
+  "industry": "software",
+  "about": "E-commerce platform",
+  "website": "https://www.nuvemshop.com.br/",
+  "linkedin": "https://www.linkedin.com/company/nuvemshop/",
+  "employees": 1500,
+  "country": "Argentina",
+  "city": "São Paulo",
+  "founders": [
+   {
+    "name": "Santiago Sosa"
+   },
+   {
+    "name": "Alejandro Vázquez"
+   }
+  ]
+ },
+ {
+  "id": "Q2009139",
+  "name": "Oberbank",
+  "industry": "finance",
+  "about": "Austrian banking company",
+  "website": "https://www.oberbank.at",
+  "linkedin": "https://www.linkedin.com/company/oberbank/",
+  "employees": 2025,
+  "country": "Austria",
+  "city": "Linz"
+ },
+ {
+  "id": "Q11994205",
+  "name": "OBOS",
+  "industry": "finance",
+  "about": "OBOS is one of the largest housing developers in Norway and Sweden",
+  "website": "https://www.obos.no",
+  "linkedin": "https://www.linkedin.com/company/obos/",
+  "employees": 2300,
+  "country": "Norway",
+  "city": "Oslo"
+ },
+ {
+  "id": "Q7078431",
+  "name": "Odyssey Re",
+  "industry": "insurance",
+  "about": "Underwriter of property and casualty treaty and facultative reinsurance company",
+  "website": "https://www.odysseyre.com/",
+  "linkedin": "https://www.linkedin.com/company/odyssey-re/",
+  "employees": 600,
+  "country": "United States",
+  "city": "Stamford"
+ },
+ {
+  "id": "Q141738026",
+  "name": "OpenService",
+  "industry": "software",
+  "about": "Mexican IT managed services company",
+  "website": "https://openservice.mx/",
+  "linkedin": "https://www.linkedin.com/company/556547/",
+  "employees": 600,
+  "country": "Mexico",
+  "city": "Apodaca Municipality"
+ },
+ {
+  "id": "Q138581141",
+  "name": "Ortem Technologies",
+  "industry": "software",
+  "about": "American custom software development company headquartered in Delaware, USA, with a development centre in India",
+  "website": "https://ortemtech.com",
+  "linkedin": "https://www.linkedin.com/company/ortemtechllc/",
+  "employees": 200,
+  "country": "United States",
+  "city": "Delaware"
+ },
+ {
+  "id": "Q135395034",
+  "name": "OUTsurance Ireland",
+  "industry": "insurance",
+  "about": "Irish insurance company, subsidiary of OUTsurance Holdings",
+  "website": "https://www.outsurance.ie/",
+  "linkedin": "https://www.linkedin.com/company/outsurance-ireland/",
+  "employees": 300,
+  "country": "Republic of Ireland",
+  "city": "Dublin"
+ },
+ {
+  "id": "Q10343513",
+  "name": "Padtec",
+  "industry": "software",
+  "about": "Brazilian company operating in the telecommunications sector, focusing on the development, manufacture and marketing of high-capacity optical communication systems.",
+  "website": "http://www.padtec.com.br",
+  "linkedin": "https://www.linkedin.com/company/60321/",
+  "employees": 685,
+  "country": "Brazil",
+  "city": "Campinas"
+ },
+ {
+  "id": "Q1760641",
+  "name": "Parametric Technology Corporation",
+  "industry": "software",
+  "about": "U.S.-based computer software company",
+  "website": "http://www.ptc.com",
+  "linkedin": "https://www.linkedin.com/company/ptc/",
+  "employees": 8000,
+  "country": "United States",
+  "city": "Boston"
+ },
+ {
+  "id": "Q133271159",
+  "name": "Payhawk",
+  "industry": "software",
+  "about": "Spend management software for businesses across Europe, the US, and the UK",
+  "website": "https://payhawk.com/",
+  "linkedin": "https://www.linkedin.com/company/payhawk/",
+  "employees": 305,
+  "country": "United States",
+  "city": "London"
+ },
+ {
+  "id": "Q139529217",
+  "name": "Planetel S.p.A.",
+  "industry": "software",
+  "about": "Italian IT and TLC company",
+  "website": "https://www.planetel.it/",
+  "linkedin": "https://www.linkedin.com/company/planetel/",
+  "employees": 227,
+  "country": "Italy",
+  "city": "Treviolo"
+ },
+ {
+  "id": "Q18689081",
+  "name": "Pohjantähti (Insurance Company)",
+  "industry": "insurance",
+  "about": "Insurance company in Finland",
+  "website": "https://www.pohjantahti.fi/",
+  "linkedin": "https://www.linkedin.com/company/pohjantahti/",
+  "employees": 256,
+  "country": "Finland",
+  "city": "Hämeenlinna"
+ },
+ {
+  "id": "Q137843751",
+  "name": "Post Oak Group",
+  "industry": "finance",
+  "about": "American investment bank based in Houston, Texas",
+  "website": "https://www.postoakgroup.co",
+  "linkedin": "https://www.linkedin.com/company/postoakgroup/",
+  "employees": 300,
+  "country": "United States",
+  "city": "Houston"
+ },
+ {
+  "id": "Q54621541",
+  "name": "Quilter Plc",
+  "industry": "finance",
+  "about": "Advice, investments and wealth management aiming to create brighter financial futures for every generation.",
+  "website": "https://www.quilter.com/",
+  "linkedin": "https://www.linkedin.com/company/quilterplc/",
+  "employees": 3000,
+  "country": "United Kingdom",
+  "city": "London"
+ },
+ {
+  "id": "Q140839433",
+  "name": "Raisin (Fintech)",
+  "industry": "fintech",
+  "about": "Choose your location to open an account with Raisin and benefit from top term deposits, savings accounts & investment products!",
+  "website": "https://raisin.com",
+  "linkedin": "https://www.linkedin.com/company/join-raisin/",
+  "employees": 711,
+  "country": "Germany",
+  "city": "Berlin"
+ },
+ {
+  "id": "Q134621969",
+  "name": "Razavi Foundation",
+  "industry": "finance",
+  "about": "Razavi Foundation is the economic arm of Astan Quds Razavi, responsible for the strategic management of its assets, real estate, subsidiaries, endowment-related economic activities, investments, and sustainable financial resources.",
+  "website": "https://bonyadrazavi.ir/",
+  "linkedin": "https://www.linkedin.com/company/bonyadrazavi/",
+  "employees": 10000,
+  "country": "Iran",
+  "city": "Razavi Foundation headquarters building"
+ },
+ {
+  "id": "Q142086746",
+  "name": "saas.group",
+  "industry": "software",
+  "about": "Group acquiring and operating B2B SaaS businesses",
+  "website": "https://saas.group/",
+  "linkedin": "https://www.linkedin.com/company/saas-group/",
+  "employees": 400,
+  "country": "United States",
+  "city": "Seattle",
+  "founders": [
+   {
+    "name": "Tim Schumacher"
+   },
+   {
+    "name": "Ulrich Essmann"
+   },
+   {
+    "name": "Tobias Schlottke"
+   }
+  ]
+ },
+ {
+  "id": "Q136678082",
+  "name": "SBS Software",
+  "industry": "finance",
+  "about": "Powerful banking software and financing software to streamline operations, ensure compliance, and drive digital transformation.",
+  "website": "https://sbs-software.com/",
+  "linkedin": "https://www.linkedin.com/company/s-b-s/",
+  "employees": 3400,
+  "country": "France",
+  "city": "Paris"
+ },
+ {
+  "id": "Q139916223",
+  "name": "Scrums.com",
+  "industry": "software",
+  "about": "The Software Engineering Orchestration Platform (SEOP). Deploy AI agents, talent, teams, tools, infrastructure, and delivery operations from one platform.",
+  "website": "https://www.scrums.com",
+  "linkedin": "https://www.linkedin.com/company/scrumsdotcom/",
+  "employees": 384,
+  "country": "United Kingdom",
+  "city": "London"
+ },
+ {
+  "id": "Q135438699",
+  "name": "sevDesk GmbH",
+  "industry": "software",
+  "about": "German software company behind the sevdesk accounting software",
+  "website": "https://sevdesk.de/",
+  "linkedin": "https://www.linkedin.com/company/sevdesk-gmbh/",
+  "employees": 230,
+  "country": "Germany",
+  "city": "Offenburg",
+  "founders": [
+   {
+    "name": "Marco Reinbold"
+   },
+   {
+    "name": "Fabian Silberer"
+   }
+  ]
+ },
+ {
+  "id": "Q2206278",
+  "name": "SIX Group",
+  "industry": "finance",
+  "about": "Swiss financial infrastructure organization",
+  "website": "https://www.six-group.com",
+  "linkedin": "https://www.linkedin.com/company/sixgroup/",
+  "employees": 4294,
+  "country": "Switzerland",
+  "city": "Zürich West"
+ },
+ {
+  "id": "Q141516100",
+  "name": "Skeepers",
+  "industry": "software",
+  "about": "User-generated content platform",
+  "website": "https://skeepers.io/",
+  "linkedin": "https://www.linkedin.com/company/skeepers/",
+  "employees": 350,
+  "country": "France",
+  "city": "Marseille"
+ },
+ {
+  "id": "Q7541907",
+  "name": "Slovenská sporiteľňa",
+  "industry": "finance",
+  "about": "Largest commercial bank in Slovakia",
+  "website": "https://www.slsp.sk/sk/ludia",
+  "linkedin": "https://www.linkedin.com/company/slsp/",
+  "employees": 3540,
+  "country": "Slovakia",
+  "city": "Bratislava"
+ },
+ {
+  "id": "Q140158899",
+  "name": "Software Orca",
+  "industry": "software",
+  "about": "Dallas-based software company providing custom mobile app development services for startups and enterprises across the United States",
+  "website": "https://www.softwareorca.com/",
+  "linkedin": "https://www.linkedin.com/company/software-orca/",
+  "employees": 200,
+  "country": "United States",
+  "city": "Dallas"
+ },
+ {
+  "id": "Q55633597",
+  "name": "SouthState Bank",
+  "industry": "finance",
+  "about": "American banking company located in South Carolina",
+  "website": "https://www.southstatebank.com/",
+  "linkedin": "https://www.linkedin.com/company/south-state-bank/",
+  "employees": 2602,
+  "country": "United States",
+  "city": "Winter Haven"
+ },
+ {
+  "id": "Q806660",
+  "name": "SozialBank",
+  "industry": "finance",
+  "about": "German credit institution with a special focus on non-profit organisations",
+  "website": "https://www.sozialbank.de",
+  "linkedin": "https://www.linkedin.com/company/sozialbank/",
+  "employees": 482,
+  "country": "Germany",
+  "city": "Cologne"
+ },
+ {
+  "id": "Q19903669",
+  "name": "Starling Bank",
+  "industry": "finance",
+  "about": "Challenger bank in the United Kingdom",
+  "website": "https://www.starlingbank.com",
+  "linkedin": "https://www.linkedin.com/company/starling-bank/",
+  "employees": 4158,
+  "country": "United Kingdom",
+  "city": "London",
+  "founders": [
+   {
+    "name": "Anne Boden"
+   }
+  ]
+ },
+ {
+  "id": "Q106671996",
+  "name": "Stibo Systems",
+  "industry": "software",
+  "about": "Danish master data management SaaS company",
+  "website": "https://www.stibosystems.com",
+  "linkedin": "https://www.linkedin.com/company/stibosystems/",
+  "employees": 721,
+  "country": "Denmark",
+  "city": "Højbjerg"
+ },
+ {
+  "id": "Q7616390",
+  "name": "Stifel",
+  "industry": "finance",
+  "about": "Stifel is a full service brokerage and investment banking firm.",
+  "website": "https://www.stifel.com/",
+  "linkedin": "https://www.linkedin.com/company/stifel-financial-corp-/",
+  "employees": 8500,
+  "country": "United States",
+  "city": "St. Louis"
+ },
+ {
+  "id": "Q1783279",
+  "name": "Storebrand",
+  "industry": "insurance",
+  "about": "Norwegian financial services company",
+  "website": "https://storebrand.com",
+  "linkedin": "https://www.linkedin.com/company/Storebrand/",
+  "employees": 2541,
+  "country": "Norway",
+  "city": "Lysaker"
+ },
+ {
+  "id": "Q1455437",
+  "name": "Targobank",
+  "industry": "finance",
+  "about": "German bank mostly active in retail banking",
+  "website": "https://www.targobank.de",
+  "linkedin": "https://www.linkedin.com/company/targobank/",
+  "employees": 7400,
+  "country": "Germany",
+  "city": "Düsseldorf"
+ },
+ {
+  "id": "Q1718069",
+  "name": "Tatra banka",
+  "industry": "finance",
+  "about": "Commercial bank located in Slovakia",
+  "website": "https://www.tatrabanka.sk/sk/personal/",
+  "linkedin": "https://www.linkedin.com/company/tatra-banka/",
+  "employees": 3726,
+  "country": "Slovakia",
+  "city": "Bratislava"
+ },
+ {
+  "id": "Q141062025",
+  "name": "Team Computers",
+  "industry": "software",
+  "about": "Team Computers brings 39+ years of expertise in cloud, infrastructure, analytics, AI, security, and digital workplace solutions to drive enterprise growth.",
+  "website": "https://teamcomputers.com/",
+  "linkedin": "https://www.linkedin.com/company/team-computers/",
+  "employees": 4000,
+  "country": "India",
+  "city": "New Delhi",
+  "founders": [
+   {
+    "name": "Ranjan Chopra"
+   }
+  ]
+ },
+ {
+  "id": "Q140219165",
+  "name": "Textile Solutions Group",
+  "industry": "software",
+  "about": "German holding company providing integrated digital software solutions for the textile, apparel, and footwear industry",
+  "website": "https://textiletsg.com",
+  "linkedin": "https://www.linkedin.com/company/ts-textile-solutions-group/",
+  "employees": 300,
+  "country": "Germany",
+  "city": "Mengerskirchen"
+ },
+ {
+  "id": "Q926806",
+  "name": "The Carlyle Group",
+  "industry": "finance",
+  "about": "American alternative asset management company",
+  "website": "http://www.carlyle.com",
+  "linkedin": "https://www.linkedin.com/company/the-carlyle-group/",
+  "employees": 2400,
+  "country": "United States",
+  "city": "Washington, D.C.",
+  "founders": [
+   {
+    "name": "David Rubenstein"
+   },
+   {
+    "name": "William E. Conway, Jr."
+   },
+   {
+    "name": "Daniel A. D'Aniello"
+   }
+  ]
+ },
+ {
+  "id": "Q84698811",
+  "name": "The RMR Group",
+  "industry": "finance",
+  "about": "Alternative asset management company",
+  "website": "https://www.rmrgroup.com/Home/",
+  "linkedin": "https://www.linkedin.com/company/the-rmr-group/",
+  "employees": 600,
+  "country": "United States",
+  "city": "Newton"
+ },
+ {
+  "id": "Q513861",
+  "name": "Tibco Software",
+  "industry": "software",
+  "about": "TIBCO Platform is the next-generation data platform that delivers mission-critical capabilities like integration, messaging, and event processing in any environment.",
+  "website": "https://www.tibco.com/",
+  "linkedin": "https://www.linkedin.com/company/tibco/",
+  "employees": 4200,
+  "country": "United States",
+  "city": "Palo Alto",
+  "founders": [
+   {
+    "name": "Vivek Ranadivé"
+   }
+  ]
+ },
+ {
+  "id": "Q137795603",
+  "name": "Tines",
+  "industry": "software",
+  "about": "Irish cybersecurity and workflow automation company",
+  "website": "https://www.tines.com",
+  "linkedin": "https://www.linkedin.com/company/tines-io/",
+  "employees": 200,
+  "country": "Republic of Ireland",
+  "city": "Dublin"
+ },
+ {
+  "id": "Q141474352",
+  "name": "Trigent Software",
+  "industry": "software",
+  "about": "American information technology services company",
+  "website": "https://trigent.com/",
+  "linkedin": "https://www.linkedin.com/company/trigent-software/",
+  "employees": 1500,
+  "country": "United States",
+  "city": "Southborough"
+ },
+ {
+  "id": "Q688452",
+  "name": "Triodos Bank",
+  "industry": "finance",
+  "about": "Ethical bank based in the Netherlands",
+  "website": "https://www.triodos.com/",
+  "linkedin": "https://www.linkedin.com/company/triodos-bank/",
+  "employees": 1271,
+  "country": "Netherlands",
+  "city": "Driebergen-Rijsenburg"
+ },
+ {
+  "id": "Q28793025",
+  "name": "Tungsten Network",
+  "industry": "software",
+  "about": "Global electronic invoicing firm.",
+  "website": "http://www.tungsten-network.com/",
+  "linkedin": "https://www.linkedin.com/company/tungsten-network/",
+  "employees": 361,
+  "country": "United Kingdom",
+  "city": "London"
+ },
+ {
+  "id": "Q55080120",
+  "name": "UiPath",
+  "industry": "software",
+  "about": "Transform enterprise operations with the UiPath Platform™ for business orchestration and automation, enabling AI agents, robots, and people to deliver secure…",
+  "website": "https://www.uipath.com/",
+  "linkedin": "https://www.linkedin.com/company/uipath/",
+  "employees": 4000,
+  "country": "United States",
+  "city": "New York City",
+  "founders": [
+   {
+    "name": "Daniel Dines"
+   }
+  ]
+ },
+ {
+  "id": "Q4052388",
+  "name": "Unibank",
+  "industry": "finance",
+  "about": "Private bank in Azerbaijan",
+  "website": "http://www.unibank.az/",
+  "linkedin": "https://www.linkedin.com/company/Unibank/",
+  "employees": 1450,
+  "country": "Azerbaijan",
+  "city": "Baku"
+ },
+ {
+  "id": "Q28169245",
+  "name": "Uniphore",
+  "industry": "software",
+  "about": "American enterprise artificial intelligence company",
+  "website": "http://www.uniphore.com/",
+  "linkedin": "https://www.linkedin.com/company/uniphore/",
+  "employees": 869,
+  "country": "United States",
+  "city": "Palo Alto",
+  "founders": [
+   {
+    "name": "Umesh Sachdev"
+   }
+  ]
+ },
+ {
+  "id": "Q66829233",
+  "name": "Unzer Group",
+  "industry": "fintech",
+  "about": "European financial technology company",
+  "website": "https://www.unzer.com/de/",
+  "linkedin": "https://www.linkedin.com/company/unzer/",
+  "employees": 750,
+  "country": "Germany",
+  "city": "Berlin"
+ },
+ {
+  "id": "Q2395237",
+  "name": "vdk bank",
+  "industry": "finance",
+  "about": "Sustainable and ethical commercial bank from Belgium",
+  "website": "https://www.vdk.be/",
+  "linkedin": "https://www.linkedin.com/company/vdk-bank/",
+  "employees": 300,
+  "country": "Belgium",
+  "city": "Keizer Karelstraat"
+ },
+ {
+  "id": "Q7918048",
+  "name": "Veeam",
+  "industry": "software",
+  "about": "Privately held information technology company",
+  "website": "https://www.veeam.com/",
+  "linkedin": "https://www.linkedin.com/company/veeam-software/",
+  "employees": 4400,
+  "country": "Switzerland",
+  "city": "Baar",
+  "founders": [
+   {
+    "name": "Ratmir Timashev"
+   }
+  ]
+ },
+ {
+  "id": "Q134581221",
+  "name": "Vivid Money",
+  "industry": "finance",
+  "about": "European financial platform for businesses",
+  "website": "https://vivid.money/",
+  "linkedin": "https://www.linkedin.com/company/vividmoney/",
+  "employees": 250,
+  "country": "Republic of Ireland",
+  "city": ""
+ },
+ {
+  "id": "Q12778981",
+  "name": "Všeobecná úverová banka",
+  "industry": "finance",
+  "about": "Commercial bank located in Slovakia",
+  "website": "https://www.vub.sk",
+  "linkedin": "https://www.linkedin.com/company/vub/",
+  "employees": 3742,
+  "country": "Slovakia",
+  "city": "Bratislava"
+ },
+ {
+  "id": "Q2537139",
+  "name": "Württembergische Gemeinde-Versicherung",
+  "industry": "insurance",
+  "about": "German insurance company based in Stuttgart",
+  "website": "https://www.wgv.de/",
+  "linkedin": "https://www.linkedin.com/company/wgvversicherung/",
+  "employees": 1214,
+  "country": "Germany",
+  "city": "Stuttgart"
+ },
+ {
+  "id": "Q135266220",
+  "name": "Zenchef",
+  "industry": "fintech",
+  "about": "French software allowing restaurateurs to manage reservations, payments, customer relations and their online visibility.",
+  "website": "https://www.zenchef.com/",
+  "linkedin": "https://www.linkedin.com/company/zenchef/",
+  "employees": 200,
+  "country": "France",
+  "city": "Paris"
+ },
+ {
+  "id": "Q55476816",
+  "name": "Zenoti",
+  "industry": "software",
+  "about": "Cloud based business management software for the wellness and beauty industry",
+  "website": "https://www.zenoti.com",
+  "linkedin": "https://www.linkedin.com/company/zenoti/",
+  "employees": 250,
+  "country": "United States",
+  "city": "Bellevue"
+ },
+ {
+  "id": "Q139022686",
+  "name": "ZiniosEdge",
+  "industry": "software",
+  "about": "Indian software engineering and digital transformation company based in Bangalore",
+  "website": "https://www.ziniosedge.com/",
+  "linkedin": "https://www.linkedin.com/company/ziniosedge/",
+  "employees": 250,
+  "country": "India",
+  "city": "Bengaluru"
+ },
+ {
+  "id": "Q230410",
+  "name": "Zurich Gruppe Deutschland",
+  "industry": "insurance",
+  "about": "European multinational insurance and financial services corporation",
+  "website": "https://www.zurich.de/",
+  "linkedin": "https://www.linkedin.com/company/6035455/",
+  "employees": 5300,
+  "country": "Germany",
+  "city": "Frankfurt"
+ },
+ {
+  "id": "Q141597761",
+  "name": "Zycus Inc.",
+  "industry": "software",
+  "about": "American enterprise procurement software company",
+  "website": "https://www.zycus.com/",
+  "linkedin": "https://www.linkedin.com/company/zycus/",
+  "employees": 5000,
+  "country": "United States",
+  "city": "Princeton"
+ }
+]

@@ -1,0 +1,3 @@
+# core-js only prints a donation message when it installs, so its script is not needed.
+allowBuilds:
+  core-js: false

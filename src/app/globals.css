@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+@theme {
+  --font-inter: "Inter Variable", system-ui, sans-serif;
+  --font-display: "Hanken Grotesk Variable", system-ui, sans-serif;
+}
+
+html {
+  background: #000;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  font-family: "Hanken Grotesk Variable", system-ui, sans-serif;
+}
+
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: #000;
+}
+
+.intro-black {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 900ms ease-in-out;
+}
+
+.intro-leaving .intro-black {
+  opacity: 1;
+}
+
+.intro-flash {
+  position: absolute;
+  inset: 0;
+  background: #f7f8f6;
+  opacity: var(--flash, 0);
+}
+
+.intro-wordmark {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #1c2620;
+  font-size: clamp(1.75rem, 6vw, 4.5rem);
+}
+
+/* Dashes as long as the path: moving the offset from 100 to 0 draws it. */
+.pen,
+.pen-line {
+  fill: none;
+  stroke-dasharray: 100px 200px;
+}
+
+.pen {
+  stroke: #fff;
+  stroke-width: 150;
+  stroke-dashoffset: calc(100px - 100px * clamp(0, (var(--word, 0) - var(--start)) / var(--span), 1));
+}
+
+.pen-line {
+  stroke: currentColor;
+  stroke-width: 45;
+  stroke-dashoffset: calc(100px - 100px * var(--line, 0));
+}
+
+.reveal,
+.reveal-fade {
+  opacity: 0;
+  transition: opacity 900ms ease-out, transform 900ms ease-out;
+}
+
+.reveal {
+  transform: translateY(20px);
+}
+
+.revealed .reveal,
+.revealed .reveal-fade {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal-fade {
+    transition: none;
+  }
+}
+
+/* Sections rise as they scroll in. Browsers without support show them normally. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .rise {
+      animation: rise ease-out both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 70%;
+    }
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(32px);
+  }
+}
+
+
+/* The chat box is a search box, because Safari puts a contact icon in ordinary ones. This hides the search box's own clear button. */
+.chat-box::-webkit-search-cancel-button {
+  display: none;
+}
+
+/* New chat messages rise into place. */
+@keyframes message-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .message-in {
+    animation: message-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+}
+
+/* The dots shown while a chat answer is on its way. */
+@keyframes waiting-dot {
+  0%,
+  60%,
+  100% {
+    opacity: 0.35;
+  }
+  30% {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .waiting-dot {
+    animation: waiting-dot 1.2s ease-in-out infinite;
+  }
+}
