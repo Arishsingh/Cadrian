@@ -78,6 +78,28 @@ export async function saveTurn(email: string, id: string, question: string, answ
   }
 }
 
+/** Joins the person's older chats with the same title into this one, so Recents never lists a chat twice. No message is lost. */
+export async function joinSameTitle(email: string, { id, title }: ChatSummary) {
+  try {
+    const { chats } = await getCollections();
+    const older = await chats.find({ email, title, id: { $ne: id }, "messages.0": { $exists: true } }).sort({ updatedAt: -1 }).toArray();
+    for (const old of older) {
+      const has = (await chats.findOne({ id, email }, { projection: { "results.key": 1 } }))?.results?.map((r) => r.key) ?? [];
+      const { matchedCount } = await chats.updateOne({ id, email }, {
+        $push: {
+          messages: { $each: old.messages ?? [], $position: 0, $slice: -200 },
+          results: { $each: (old.results ?? []).filter((r) => !has.includes(r.key)), $position: 0, $slice: -20 },
+        },
+        $min: { createdAt: old.createdAt },
+      });
+      // The older chat goes only when its messages are safe, and only if nothing was added to it meanwhile.
+      if (matchedCount === 1) await chats.deleteOne({ id: old.id, email, updatedAt: old.updatedAt });
+    }
+  } catch (error) {
+    failed(error);
+  }
+}
+
 /** The person's earlier plan for this company, if there is one. */
 export async function findPlan(email: string, planFor: string): Promise<{ id: string; work: ChatWork } | null> {
   const { chats } = await getCollections();

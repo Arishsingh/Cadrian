@@ -1,9 +1,10 @@
 "use server";
 
+import { after } from "next/server";
 import { askAI } from "./ai";
 import { getSessionUser } from "./auth";
 import { foundText, type ChatMessage, type ChatSummary, type ChatTitle } from "./chatTypes";
-import { isChatId, saveTurn } from "./chats";
+import { isChatId, joinSameTitle, saveTurn } from "./chats";
 import { DETAILS_VERSION, kindOf, onlyComplete, type Company, type Founder, type SearchResult } from "./companies";
 import { readSites } from "./siteAbout";
 import { brandPage, linkedInPage } from "./linkedin";
@@ -265,6 +266,7 @@ export async function findCompanies(input: string, chatId: string): Promise<Chat
     saveTurn(user.email, chatId, input.trim(), message, title),
     message.result && rememberSearch(user.email, message.result.key),
   ]);
+  if (chat) after(() => joinSameTitle(user.email, chat)); // The answer does not wait for this.
   return { message, chat };
 }
 

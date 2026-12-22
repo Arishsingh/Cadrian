@@ -81,6 +81,8 @@ export default function Dashboard({ name, email, saved, savedChats }: { name: st
   const panel = useRef<HTMLElement>(null);
   /** The chat the person asked for last. Slow replies check it before changing the page. */
   const wanted = useRef(chatId);
+  /** Chats that got older messages on the server, so they are read again when opened. */
+  const grown = useRef(new Set<string>());
 
   const { messages } = loaded[chatId] ?? EMPTY_CHAT;
   const busy = working.includes(`send ${chatId}`);
@@ -130,7 +132,7 @@ export default function Dashboard({ name, email, saved, savedChats }: { name: st
   }
 
   async function reopen(id: string) {
-    if (loaded[id]) return showChat(id);
+    if (loaded[id] && (id === chatId || !grown.current.has(id))) return showChat(id);
     wanted.current = id;
     setOpeningId(id);
     setChatNotice("");
@@ -138,6 +140,7 @@ export default function Dashboard({ name, email, saved, savedChats }: { name: st
       const chat = await readSaved(id);
       if (wanted.current !== id) return;
       update(id, () => chat);
+      grown.current.delete(id);
       showChat(id);
     } catch {
       if (wanted.current === id) setChatNotice("That chat couldn't be opened. Try again.");
@@ -160,8 +163,12 @@ export default function Dashboard({ name, email, saved, savedChats }: { name: st
 
   /** Moves a saved chat to the top of Recents. */
   function noteSaved(chat: ChatSummary | null) {
-    if (chat) setChats((old) => [chat, ...old.filter((c) => c.id !== chat.id)]);
-    else setChatNotice("The last answer couldn't be saved.");
+    if (chat) {
+      // The server joins older chats with the same title into this one.
+      const joined = (c: ChatSummary) => !c.plan && c.id !== chat.id && c.title === chat.title;
+      if (chats.some(joined)) grown.current.add(chat.id);
+      setChats((old) => [chat, ...old.filter((c) => c.id !== chat.id && !joined(c))]);
+    } else setChatNotice("The last answer couldn't be saved.");
   }
 
   async function send(text: string) {
@@ -190,7 +197,7 @@ export default function Dashboard({ name, email, saved, savedChats }: { name: st
   }
 
   const matches = (label: string) => label.toLowerCase().includes(query.trim().toLowerCase());
-  const mainViews = (["workspace", "companies", "opportunities", "insights", "guide"] as const).filter((v) => matches(VIEWS[v].label));
+  const mainViews = (["guide", "workspace", "companies", "opportunities", "insights"] as const).filter((v) => matches(VIEWS[v].label));
   // Plans open from their company, so Recents lists only chats.
   const shownChats = chats.filter((c) => !c.plan && matches(c.title));
 
