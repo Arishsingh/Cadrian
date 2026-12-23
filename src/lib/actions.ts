@@ -64,8 +64,21 @@ export async function signUp(nameInput: string, emailInput: string, password: st
   } catch (error) {
     // The unique indexes reject a name or email that is already used.
     if (error instanceof MongoServerError && error.code === 11000) {
+      try {
+        // Someone who already has this account, and knows its password, is simply logged in.
+        const { users } = await getCollections();
+        const user = await users.findOne({ email });
+        if (user && (await checkPassword(password, user.passwordHash))) {
+          await users.updateOne({ email }, { $set: { lastLoginAt: new Date() } });
+          await startSession(user, remember === true);
+          return { ok: true };
+        }
+        if (user) return fail("This email already has an account with a different password. Sign in instead.");
+      } catch (again) {
+        return databaseError(again);
+      }
       if (error.keyPattern?.nameKey) return fail("That name is already taken. Try adding your last name.");
-      return fail("An account with this email already exists. Sign in instead.");
+      return fail("This account already exists. Sign in instead.");
     }
     return databaseError(error);
   }

@@ -5,8 +5,8 @@ type Place = "workspace" | "companies" | "opportunities" | "insights";
 const STEPS: { title: string; text: string; points: string[]; to: Place; button: string }[] = [
   {
     title: "Find companies in a place",
-    text: "Type a state, city or area in Workspace. You can also ask for one kind of business, such as “hotels in Mumbai”.",
-    points: ["You see only companies with a description, a website and an exact LinkedIn page.", "Each chat is saved in Recents, so you can open it again later.", "A new place can take up to 30 seconds. Places searched in the last few days open faster."],
+    text: "Type a state, city or area in Workspace, such as “give me data of Mumbai”. It covers the whole place. You can also ask for one kind of business, such as “hotels in Mumbai”.",
+    points: ["You see only companies with a description, a website and an exact LinkedIn page.", "Each chat is saved in Recents, so you can open it again later.", "A new city or state can take about a minute. Places searched in the last few days open faster."],
     to: "workspace", button: "Open Workspace",
   },
   {
@@ -16,15 +16,15 @@ const STEPS: { title: string; text: string; points: string[]; to: Place; button:
     to: "companies", button: "Open Companies",
   },
   {
-    title: "Choose a company that fits Cadrian",
-    text: "Opportunities lists 205 companies in finance, insurance, financial technology and software, with 200 to 10,000 people. Cadrian’s own website names this kind of customer.",
-    points: ["Filter by industry or country.", "They are possible customers, not Cadrian’s real ones."],
+    title: "Choose a company to help",
+    text: "Opportunities shows the companies found in one of your chats. It is empty until a chat has found some.",
+    points: ["Choose a chat by its name, such as “Companies in Mumbai”.", "Filter by type of business, then press Plan next to a company."],
     to: "opportunities", button: "Open Opportunities",
   },
   {
     title: "See who is ready for AI",
-    text: "Insights puts those companies on one graph. Higher means more public signs of AI. Further right means more public signs of modern technology.",
-    points: ["The bottom right is the best place to pitch: good technology, few signs of AI.", "Click a dot to see what its scores are based on."],
+    text: "Insights puts the same chat’s companies on one graph. Higher means more public signs of AI. Further right means more public signs of modern technology.",
+    points: ["The bottom right is the best place to pitch: good technology, few signs of AI.", "Click a dot to see what its scores are based on.", "The first check of a chat can take about a minute."],
     to: "insights", button: "Open Insights",
   },
   {
@@ -36,8 +36,8 @@ const STEPS: { title: string; text: string; points: string[]; to: Place; button:
 ];
 
 const FACTS: [string, string][] = [
-  ["Companies in a place", "OpenStreetMap and Wikidata, plus the companies’ own websites. Small or new companies may be missing."],
-  ["AI and technology scores", "Company websites and public domain records, collected on 23 December 2026. They show public signs, not everything a company uses."],
+  ["Companies in a place", "Wikidata for companies with their head office there, OpenStreetMap for shops and branches, plus the companies’ own websites. Small or new companies may be missing."],
+  ["AI and technology scores", "Company websites and public domain records, checked again after 30 days. They show public signs, not everything a company uses."],
   ["Plans and pitches", "Written by AI from public facts. If the AI is busy or has reached its daily limit, you get ready-made ideas for that type of business."],
   ["Percentages and effort", "Estimates to help you compare ideas. They are not measured results."],
   ["Your chats and plans", "Saved to your account. Other accounts can’t open them."],

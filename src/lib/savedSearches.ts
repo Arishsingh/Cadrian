@@ -15,12 +15,20 @@ export async function saveSearch(result: SearchResult) {
   await searches.updateOne({ key: result.key }, { $set: { packed: pack(result), savedAt: new Date() } }, { upsert: true });
 }
 
-/** The complete companies of several saved searches, by key. */
+/** Starts every key. It goes up when searches find more, and saved lists then follow by themselves. */
+export const KEY_VERSION = "v6";
+const newest = (key: string) => key.replace(/^v\d+\|/, `${KEY_VERSION}|`);
+
+/** The complete companies of several saved searches, by the key that was asked for. An older list is replaced by the newest one of the same search. */
 export async function readSearches(keys: string[]) {
   if (keys.length === 0) return new Map<string, SearchResult>();
   const { searches } = await getCollections();
-  const list = await searches.find({ key: { $in: keys }, packed: { $exists: true } }).toArray();
-  return new Map(list.map((s) => [s.key, unpack(s.packed)]));
+  const list = await searches.find({ key: { $in: [...new Set([...keys, ...keys.map(newest)])] }, packed: { $exists: true } }).toArray();
+  const found = new Map(list.map((s) => [s.key, s.packed]));
+  return new Map(keys.flatMap((key): [string, SearchResult][] => {
+    const packed = found.get(newest(key)) ?? found.get(key);
+    return packed ? [[key, unpack(packed)]] : [];
+  }));
 }
 
 /** The person's own recent searches, newest first. */
@@ -28,7 +36,8 @@ export async function getSavedSearches(email: string): Promise<SearchResult[]> {
   const { users } = await getCollections();
   const keys = (await users.findOne({ email }, { projection: { searchKeys: 1 } }))?.searchKeys ?? [];
   const found = await readSearches(keys);
-  return keys.flatMap((key) => found.get(key) ?? []).filter((r) => r.companies.length > 0);
+  const lists = keys.flatMap((key) => found.get(key) ?? []).filter((r) => r.companies.length > 0);
+  return [...new Map(lists.map((r) => [r.key, r])).values()];
 }
 
 /** Puts a search first in the person's Companies list. If it fails, only that list misses out, not the answer. */

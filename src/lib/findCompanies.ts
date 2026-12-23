@@ -1,4 +1,4 @@
-"use server";
+import "server-only";
 
 import { after } from "next/server";
 import { askAI } from "./ai";
@@ -6,9 +6,11 @@ import { getSessionUser } from "./auth";
 import { foundText, type ChatMessage, type ChatSummary, type ChatTitle } from "./chatTypes";
 import { isChatId, joinSameTitle, saveTurn } from "./chats";
 import { DETAILS_VERSION, kindOf, onlyComplete, type Company, type Founder, type SearchResult } from "./companies";
+import { fromHeadOffices } from "./headOffices";
+import { readRequest, WORDS } from "./readRequest";
 import { readSites } from "./siteAbout";
 import { brandPage, linkedInPage } from "./linkedin";
-import { readSearch, rememberSearch, saveSearch } from "./savedSearches";
+import { KEY_VERSION, readSearch, rememberSearch, saveSearch } from "./savedSearches";
 
 type FindResult = { ok: true; result: SearchResult } | { ok: true; reply: string; title?: ChatTitle } | { ok: false; message: string };
 /** The chat is null when the answer could not be saved. */
@@ -25,13 +27,6 @@ type Box = { south: number; north: number; west: number; east: number };
 
 const HEADERS = { "User-Agent": "local-business-finder/0.1", "Accept-Language": "en" };
 const DEFAULT_SEARCHES = ["clinic", "dentist", "hotel", "estate agent", "insurance", "restaurant", "supermarket", "school"];
-/** Words a person may type, and the phrase the map service understands. */
-const WORDS: [RegExp, string][] = [
-  [/dentist|dental/i, "dentist"], [/clinic|doctor|health/i, "clinic"], [/hospital/i, "hospital"], [/hotel/i, "hotel"],
-  [/restaurant|food/i, "restaurant"], [/caf[eé]|coffee/i, "cafe"], [/law|legal/i, "lawyer"],
-  [/estate|property|realtor/i, "estate agent"], [/account/i, "accountant"], [/insurance/i, "insurance"],
-  [/bank/i, "bank"], [/school/i, "school"], [/college/i, "college"], [/pharmac|chemist/i, "pharmacy"], [/supermarket|grocer/i, "supermarket"],
-];
 const AREAS = new Set(["place", "boundary", "highway", "railway", "landuse", "natural", "leisure", "waterway"]);
 const HALF_SIDE = 0.027; // Degrees of latitude: about 3 km from the centre.
 
@@ -189,13 +184,6 @@ async function addFacts(companies: Found[]): Promise<Company[]> {
   });
 }
 
-/** Accepts a place ("Koramangala, Bangalore") or a type and a place ("dentists in Koramangala"). */
-function readMessage(text: string) {
-  const match = text.match(/^(.*?)\b(?:in|near|around|at)\s+(.+)$/i);
-  const wanted = match ? WORDS.filter(([word]) => word.test(match[1])).map(([, phrase]) => phrase) : [];
-  return { place: (match ? match[2] : text).replace(/[?.!]+$/, "").trim(), searches: wanted };
-}
-
 const GREETING = /^(h+i+|h+e+l+o+|h+e+y+|yo|hiya|namaste|good (morning|afternoon|evening))( (there|everyone|team|cadrian|bot))?[\s!.,?]*$/i;
 const GREETING_REPLY = "Hello! I can find companies for you. Which state or locality should I search?";
 
@@ -220,7 +208,7 @@ const REQUEST_SCHEMA = {
   },
 };
 const REQUEST_INSTRUCTIONS = `You read messages for a dashboard that finds companies on a map.
-What the dashboard does: Workspace finds companies in a state or locality. Companies shows them in a table with Excel and PDF downloads. Opportunities lists 205 companies Cadrian could help, and Plan shows what to build for one. Insights is a graph of those companies by public signs of AI and technology.
+What the dashboard does: Workspace finds companies in a state or locality. Companies shows them in a table with Excel and PDF downloads. Opportunities lists the companies found in one chat, and Plan shows what to build for one. Insights is a graph of the same companies by public signs of AI and technology.
 - Greetings, thanks, small talk and random letters are not places, even if a place has a similar name. Use intent "answer": respond to what the person said first, then ask which place to search.
 - If the message clearly names a place, use intent "search". place: the place with its city or country when given, spelling corrected, in the form "Bandra, Mumbai". types: only business types the person asked for, else an empty list. reply: an empty string.
 - Otherwise use intent "answer", an empty place and an empty list. reply: at most 2 short sentences in simple English. Help with using the dashboard, or ask which place to search.
@@ -242,15 +230,15 @@ async function understand(text: string) {
 
 /** "Hotels in Shoreditch" or "Companies in Mumbai". The business types are the middle part of the key made below. */
 function placeTitle({ key, place }: SearchResult): ChatTitle {
-  const types = key.split("|")[1].split("+").filter(Boolean).map((t) => (t.endsWith("y") ? `${t.slice(0, -1)}ies` : `${t}s`));
+  const types = key.split("|")[1].split("+").filter(Boolean).map((t) => (/^(insurance|software company)$/.test(t) ? `${t.split(" ")[0]} companies` : t.endsWith("y") ? `${t.slice(0, -1)}ies` : `${t}s`));
   const what = types.length === 0 || types.length > 2 ? "companies" : types.join(" and ");
   return { text: `${what[0].toUpperCase()}${what.slice(1)} in ${place.split(",")[0]}`, level: 2 };
 }
 
-const keyFor = (place: string, searches: string[]) => `v5|${searches.join("+")}|${place.toLowerCase().replace(/\s+/g, " ")}`;
+const keyFor = (place: string, searches: string[]) => `${KEY_VERSION}|${searches.join("+")}|${place.toLowerCase().replace(/\s+/g, " ")}`;
 
 /** Answers one chat message and saves both in the person's chat. */
-export async function findCompanies(input: string, chatId: string): Promise<ChatAnswer> {
+export async function findCompanies(input: unknown, chatId: unknown): Promise<ChatAnswer> {
   const say = (text: string): ChatAnswer => ({ message: { from: "bot", text }, chat: null });
   if (typeof input !== "string" || !input.trim() || input.length > 200 || !isChatId(chatId)) return say("Type a place, such as Koramangala, Bangalore.");
   const user = await getSessionUser();
@@ -273,22 +261,23 @@ export async function findCompanies(input: string, chatId: string): Promise<Chat
 async function search(input: string): Promise<FindResult> {
   try {
     if (GREETING.test(input.trim())) return { ok: true, reply: GREETING_REPLY, title: { text: "Greeting", level: 0 } };
-    const simple = readMessage(input.trim());
+    const simple = readRequest(input);
     // A repeated search is answered from the database, without using the AI.
     const repeated = await readSearch(keyFor(simple.place, simple.searches));
     const known = repeated && sameName(simple.place, [repeated.place.split(",")[0]]) ? repeated : null;
-    const request = known ? simple : ((await understand(input.trim())) ?? simple);
-    if ("reply" in request) return { ok: true, reply: request.reply, title: request.title };
-    const { place, searches } = request;
-    if (!place) return { ok: false, message: "Type a place, such as Koramangala, Bangalore." };
+    // A clear request doesn't need the AI, so it also works when the AI has reached its daily limit.
+    const request = known || simple.sure ? simple : ((await understand(input.trim())) ?? simple);
+    if ("reply" in request && request.reply) return { ok: true, reply: request.reply, title: request.title };
+    const { place, searches } = "place" in request ? request : simple;
+    if (!place) return { ok: true, reply: "Which state, city or area should I search? For example, type “companies in Mumbai”." };
 
     const key = keyFor(place, searches);
     const old = known ?? (await readSearch(key));
-    if (old?.version === DETAILS_VERSION) return { ok: true, result: onlyComplete(old) };
+    if (old?.version === DETAILS_VERSION && !old.partial) return { ok: true, result: onlyComplete(old) };
 
-    const findPlace = () => mapSearch({ q: place, limit: "1", addressdetails: "1", namedetails: "1" });
+    const findPlace = () => mapSearch({ q: place, limit: "1", addressdetails: "1", namedetails: "1", extratags: "1" });
     const [found] = await findPlace().catch(findPlace); // One retry: the free service is sometimes slow.
-    if (!found) return { ok: false, message: `I couldn't find “${place}” on the map. Check the spelling, or add the city.` };
+    if (!found) return { ok: true, reply: `I couldn't find a place called “${place.slice(0, 60)}”. Type a state, city or area, such as “companies in Mumbai”.` };
 
     // A single shop or office can share a name with an ordinary word, so only areas, streets and stations count.
     if (!AREAS.has(found.category)) return { ok: true, reply: `I couldn't find a place called “${place}”. Which state or locality should I search?` };
@@ -312,20 +301,31 @@ async function search(input: string): Promise<FindResult> {
     const state = found.addresstype === "state" ? found.address?.state : undefined;
     const inside = (p: Place) => !state || p.address?.state === state;
 
-    const [main, extra] = await Promise.all([
-      fromMapSearch(box, searches.length ? searches : DEFAULT_SEARCHES, inside),
-      searches.length || large ? [] : fromOverpass(box),
-    ]);
-    const unique = [...new Map([...extra, ...main.list].map((c) => [c.id, c])).values()];
-    // The most complete companies come first.
+    // The most complete shops and branches come first.
     const detail = (c: Company) => (c.founders ? 2 : 0) + Number(Boolean(c.phone)) + Number(Boolean(c.website));
     const a = found.address ?? {};
     const names = [found.name || found.display_name.split(", ")[0], a.city ?? a.town ?? a.village ?? a.county ?? a.state, a.country];
     const placeName = [...new Set(names.filter(Boolean))].join(", ");
-    const companies = (await readSites(await addFacts(unique))).map((c) => ({ ...c, place: placeName })).sort((x, y) => detail(y) - detail(x));
-    const result: SearchResult = { key, place: placeName, label: searches.length ? `${placeName} (${searches.join(", ")})` : placeName, companies, version: DETAILS_VERSION };
-    // An incomplete list is shown but not saved, so the next search tries again.
-    if (companies.length > 0 && main.complete) await saveSearch(result);
+    const wanted = WORDS.filter(([, phrase]) => searches.includes(phrase)).map(([word]) => word);
+    // Shops and branches come from the map. Companies with their head office here come from Wikidata, for the whole city or state.
+    const [local, offices] = await Promise.all([
+      Promise.all([
+        fromMapSearch(box, searches.length ? searches : DEFAULT_SEARCHES, inside).catch(() => ({ list: [], complete: false })),
+        searches.length || large ? [] : fromOverpass(box),
+      ]).then(async ([main, extra]) => ({
+        list: await readSites(await addFacts([...new Map([...extra, ...main.list].map((c) => [c.id, c])).values()])),
+        complete: main.complete,
+      })),
+      fromHeadOffices(found.extratags?.wikidata ?? "", placeName, wanted).then(async (o) => ({ ...o, list: await readSites(o.list) })),
+    ]);
+    if (local.list.length + offices.list.length === 0 && !(local.complete && offices.complete)) throw new Error("No source answered");
+    const companies = [
+      ...offices.list,
+      ...local.list.map((c) => ({ ...c, place: placeName })).sort((x, y) => detail(y) - detail(x)),
+    ];
+    const result: SearchResult = { key, place: placeName, label: searches.length ? `${placeName} (${searches.join(", ")})` : placeName, companies, version: DETAILS_VERSION, partial: !(local.complete && offices.complete) };
+    // A pause in the database must not lose an answer that took a minute to find.
+    if (companies.length > 0) await saveSearch(result).catch(() => saveSearch(result)).catch((error) => console.error("Saving a search failed:", error instanceof Error ? error.name : "unknown error"));
     return { ok: true, result: onlyComplete(result) };
   } catch (error) {
     console.error("Company search failed:", error instanceof Error ? error.name : "unknown error");

@@ -34,6 +34,8 @@ export type SearchResult = {
   hidden?: number;
   /** Which details were collected. Searches saved with an older number are done again. */
   version?: number;
+  /** A source didn't answer fully, so the next search tries again. */
+  partial?: boolean;
 };
 
 /** Some addresses in the map data are broken, such as "https://http//www.example.com". */
@@ -65,7 +67,7 @@ export const KINDS = {
   education: { label: "Education", does: "Teaches students and handles admissions.", tasks: ["Answering emails from parents.", "Sending fee reminders.", "Typing admission forms into the system."] },
   shop: { label: "Shops", does: "Sells products to customers.", tasks: ["Answering customer emails.", "Checking supplier invoices.", "Making a weekly sales report."] },
   software: { label: "Software and IT", does: "Makes software or runs IT services for other businesses.", tasks: ["Sorting customer support tickets and escalations.", "Typing new customer onboarding forms into the system.", "Sending renewal reminders and follow-ups.", "Making a weekly sales report."] },
-  office: { label: "Other offices", does: "Provides services from an office.", tasks: ["Sorting the email inbox.", "Checking invoices.", "Making a weekly report."] },
+  office: { label: "Other companies", does: "Provides services from an office.", tasks: ["Sorting the email inbox.", "Checking invoices.", "Making a weekly report."] },
 } as const;
 export type Kind = keyof typeof KINDS;
 

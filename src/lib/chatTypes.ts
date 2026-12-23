@@ -15,7 +15,7 @@ export type ChatWork = { items: Opportunity[]; ai: boolean; planFor: string; ver
 /** One chat with everything made in it: the messages, the companies found and the plan. */
 export type ChatData = ChatWork & { messages: ChatMessage[] };
 /** A plan opens on its own page, a chat opens in Workspace. */
-export type ChatSummary = { id: string; title: string; plan?: boolean };
+export type ChatSummary = { id: string; title: string; plan?: boolean; /** The chat found companies. */ found?: boolean };
 
 /** A chat keeps its title until a clearer one comes along: 0 small talk, 1 a question, 2 a place or a plan. */
 export type ChatTitle = { text: string; level: 0 | 1 | 2 };

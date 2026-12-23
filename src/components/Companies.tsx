@@ -92,7 +92,7 @@ export default function Companies({ results }: { results: SearchResult[] }) {
   );
 }
 
-function Credit() {
+export function Credit() {
   return (
     <p className="mt-8 text-center text-xs text-white/60">
       Company data © <Out href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</Out>. Founders from <Out href="https://www.wikidata.org">Wikidata</Out>.

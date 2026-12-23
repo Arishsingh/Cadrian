@@ -2,21 +2,24 @@
 
 import dynamic from "next/dynamic";
 import Image from "next/image";
-import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
+import { useCallback, useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { flushSync } from "react-dom";
 import { allCompanies, type SearchResult } from "@/lib/companies";
 import { deleteChat } from "@/lib/chatActions";
 import { EMPTY_CHAT, type ChatData, type ChatMessage, type ChatSummary } from "@/lib/chatTypes";
-import { findCompanies } from "@/lib/findCompanies";
+import type { ChatAnswer } from "@/lib/findCompanies";
 
 import AccountMenu from "./AccountMenu";
 import Chat from "./Chat";
+import ChatCompanies from "./ChatCompanies";
 import Companies from "./Companies";
 import Guide from "./Guide";
 import RecentChats from "./RecentChats";
+import { serverProblem } from "@/lib/serverProblem";
 import Settings from "./Settings";
+import { useLatestVersion } from "./useLatestVersion";
 
-const Targets = dynamic(() => import("./Targets"), { loading: () => <p className="pt-10 text-white/75">Loading companies…</p> });
+const Opportunities = dynamic(() => import("./Opportunities"), { loading: () => <p className="pt-10 text-white/75">Loading companies…</p> });
 const Insights = dynamic(() => import("./Insights"), { loading: () => <p className="pt-10 text-white/75">Loading the graph…</p> });
 
 const FOCUS = "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white";
@@ -65,6 +68,18 @@ function NavItem({ active = false, onClick, children }: { active?: boolean; onCl
   );
 }
 
+async function readSaved(id: string): Promise<ChatData> {
+  const response = await fetch(`/api/chats/${id}`);
+  if (!response.ok) throw new Error(`Opening a chat returned ${response.status}`);
+  return response.json();
+}
+
+async function ask(text: string, chatId: string): Promise<ChatAnswer> {
+  const response = await fetch("/api/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ text, chatId }) });
+  if (!response.ok) throw new Error(`Asking returned ${response.status}`);
+  return response.json();
+}
+
 export default function Dashboard({ name, email, saved, savedChats }: { name: string; email: string; saved: SearchResult[]; savedChats: ChatSummary[] }) {
   const [view, setView] = useState<View>("workspace");
   const [chats, setChats] = useState(savedChats);
@@ -74,6 +89,8 @@ export default function Dashboard({ name, email, saved, savedChats }: { name: st
   const [openingId, setOpeningId] = useState("");
   const [working, setWorking] = useState<string[]>([]);
   const [results, setResults] = useState(saved);
+  /** The chat chosen in Opportunities or Insights. Empty means the open chat, or else the newest one with companies. */
+  const [chosenId, setChosenId] = useState("");
   const [query, setQuery] = useState("");
   const [menuOpen, setMenuOpen] = useState(false);
   const [chatNotice, setChatNotice] = useState("");
@@ -83,6 +100,8 @@ export default function Dashboard({ name, email, saved, savedChats }: { name: st
   const wanted = useRef(chatId);
   /** Chats that got older messages on the server, so they are read again when opened. */
   const grown = useRef(new Set<string>());
+
+  useLatestVersion(working.length > 0);
 
   const { messages } = loaded[chatId] ?? EMPTY_CHAT;
   const busy = working.includes(`send ${chatId}`);
@@ -115,6 +134,7 @@ export default function Dashboard({ name, email, saved, savedChats }: { name: st
   function showChat(id: string) {
     wanted.current = id;
     setChatId(id);
+    setChosenId("");
     setChatNotice("");
     open("workspace");
   }
@@ -125,11 +145,10 @@ export default function Dashboard({ name, email, saved, savedChats }: { name: st
     open(next);
   }
 
-  async function readSaved(id: string): Promise<ChatData> {
-    const response = await fetch(`/api/chats/${id}`);
-    if (!response.ok) throw new Error(`Opening a chat returned ${response.status}`);
-    return response.json();
-  }
+  const load = useCallback(async (id: string) => {
+    const chat = await readSaved(id);
+    setLoaded((all) => (all[id] ? all : { ...all, [id]: chat }));
+  }, []);
 
   async function reopen(id: string) {
     if (loaded[id] && (id === chatId || !grown.current.has(id))) return showChat(id);
@@ -156,8 +175,8 @@ export default function Dashboard({ name, email, saved, savedChats }: { name: st
       if (!(await deleteChat(id))) return setChatNotice("That chat couldn't be deleted. Refresh the page.");
       setChats((old) => old.filter((c) => c.id !== id));
       if (wanted.current === id) showChat(crypto.randomUUID());
-    } catch {
-      setChatNotice("Couldn't delete that chat. Try again.");
+    } catch (error) {
+      setChatNotice(serverProblem(error));
     }
   }
 
@@ -179,9 +198,12 @@ export default function Dashboard({ name, email, saved, savedChats }: { name: st
     setWorking((old) => [...old, job]);
     setChatNotice("");
     try {
-      const { message, chat } = await findCompanies(text, id);
+      const { message, chat } = await ask(text, id);
       const { result } = message;
-      if (result) setResults((old) => [result, ...old.filter((r) => r.key !== result.key)]);
+      if (result) {
+        setResults((old) => [result, ...old.filter((r) => r.key !== result.key)]);
+        setChosenId("");
+      }
       say(message);
       noteSaved(chat);
     } catch {
@@ -200,6 +222,9 @@ export default function Dashboard({ name, email, saved, savedChats }: { name: st
   const mainViews = (["guide", "workspace", "companies", "opportunities", "insights"] as const).filter((v) => matches(VIEWS[v].label));
   // Plans open from their company, so Recents lists only chats.
   const shownChats = chats.filter((c) => !c.plan && matches(c.title));
+
+  const foundChats = chats.filter((c) => c.found);
+  const source = [chosenId, chatId].map((id) => foundChats.find((c) => c.id === id)).find(Boolean) ?? foundChats[0];
 
   function openFirst(e: FormEvent) {
     e.preventDefault();
@@ -282,9 +307,13 @@ export default function Dashboard({ name, email, saved, savedChats }: { name: st
               </div>
             )}
 
-            {view === "opportunities" && <div className="pt-16"><Targets /></div>}
-
-            {view === "insights" && <Insights />}
+            {(view === "opportunities" || view === "insights") && (
+              <ChatCompanies chats={foundChats} chat={source} data={source && loaded[source.id]} onChoose={setChosenId} onLoad={load} onStart={() => open("workspace")}>
+                {(found, chat, menu) => view === "insights"
+                  ? <Insights key={`${chat.id} ${found.length}`} chatId={chat.id} title={chat.title} companies={found} menu={menu} />
+                  : <Opportunities key={chat.id} title={chat.title} companies={found} menu={menu} />}
+              </ChatCompanies>
+            )}
 
             {view === "settings" && <Settings name={name} email={email} companyCount={companies.length} onCleared={() => setResults([])} />}
 

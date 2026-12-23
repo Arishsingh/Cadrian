@@ -57,6 +57,6 @@ export async function downloadPdf(companies: Company[], label: string) {
     },
   });
   drawFooter(pdf, `${targets ? "From Wikidata and company websites." : "Company data © OpenStreetMap contributors."} Check details before you use them.`, margin);
-  pdf.setProperties({ title: `Companies: ${label}` });
+  pdf.setProperties({ title: label });
   await pdf.save(fileName(label, "pdf"), { returnPromise: true });
 }

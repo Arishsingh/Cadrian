@@ -3,7 +3,7 @@ import { foundText, type ChatData, type ChatMessage, type ChatSummary, type Chat
 import { DETAILS_VERSION } from "./companies";
 import { getCollections } from "./db";
 import { pack, unpack } from "./pack";
-import { readSearches } from "./savedSearches";
+import { KEY_VERSION, readSearches } from "./savedSearches";
 
 const RECENT = 50;
 
@@ -22,8 +22,8 @@ const retitle = ({ text, level }: ChatTitle) => {
 /** The person's newest chats. Every read and write below also checks the owner's email. */
 export async function listChats(email: string): Promise<ChatSummary[]> {
   const { chats } = await getCollections();
-  const list = await chats.find({ email }, { projection: { _id: 0, id: 1, title: 1, "work.planFor": 1, "messages.from": 1 } }).sort({ updatedAt: -1 }).limit(RECENT).toArray();
-  return list.map(({ id, title, work, messages }) => ({ id, title, plan: Boolean(work && !messages?.length) }));
+  const list = await chats.find({ email }, { projection: { _id: 0, id: 1, title: 1, "work.planFor": 1, "messages.from": 1, "results.key": 1 } }).sort({ updatedAt: -1 }).limit(RECENT).toArray();
+  return list.map(({ id, title, work, messages, results }) => ({ id, title, found: Boolean(results?.length), plan: Boolean(work && !messages?.length) }));
 }
 
 export async function readChat(email: string, id: string): Promise<ChatData | null> {
@@ -32,7 +32,7 @@ export async function readChat(email: string, id: string): Promise<ChatData | nu
   if (!chat) return null;
   const results = new Map((chat.results ?? []).map((r) => [r.key, unpack(r.packed)]));
   // Lists saved with fewer details are replaced by a newer copy of the same search, if there is one.
-  const outdated = [...results.values()].filter((r) => r.version !== DETAILS_VERSION).map((r) => r.key);
+  const outdated = [...results].filter(([key, r]) => r.version !== DETAILS_VERSION || !key.startsWith(`${KEY_VERSION}|`)).map(([key]) => key);
   for (const [key, result] of await readSearches(outdated)) results.set(key, result);
   return {
     messages: (chat.messages ?? []).map(({ from, text, key }) => {
@@ -70,9 +70,9 @@ export async function saveTurn(email: string, id: string, question: string, answ
           }),
         },
       }],
-      { upsert: true, returnDocument: "after", projection: { title: 1 } },
+      { upsert: true, returnDocument: "after", projection: { title: 1, "results.key": 1 } },
     );
-    return chat && { id, title: chat.title };
+    return chat && { id, title: chat.title, found: Boolean(chat.results?.length) };
   } catch (error) {
     return failed(error);
   }
@@ -123,6 +123,13 @@ export async function findCompany(email: string, id: string) {
   for (const result of (await readSearches(keys)).values()) {
     const company = result.companies.find((c) => c.id === id);
     if (company) return company;
+  }
+  // Shared searches are deleted after a week. A chat keeps its own copy.
+  for await (const chat of chats.find({ email }, { projection: { results: 1 } }).sort({ updatedAt: -1 }).limit(RECENT)) {
+    for (const { packed } of chat.results ?? []) {
+      const company = unpack(packed).companies.find((c) => c.id === id);
+      if (company) return company;
+    }
   }
   return null;
 }

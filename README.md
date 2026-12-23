@@ -8,8 +8,8 @@ This is a concept project made for an interview. It is not an official Cadrian w
 
 - **Workspace:** type a state, city or area in a chat and get its companies, with a description, website and LinkedIn page. Chats are saved.
 - **Companies:** all results in one table, with Excel and PDF downloads.
-- **Opportunities:** 205 companies in finance, insurance, financial technology and software that fit the kind of customer Cadrian describes.
-- **Insights:** a graph of those companies by public signs of AI and technology.
+- **Opportunities:** the companies found in one chat, chosen by the chat's name. It is empty until a chat has found some.
+- **Insights:** a graph of the same chat's companies by public signs of AI and technology.
 - **Plan:** a page for one company with what they do, how AI can fit in, what to build and a short pitch. It can be saved as a PDF.
 
 ## Built with
@@ -36,5 +36,5 @@ Open http://localhost:3000. To use MongoDB Atlas, run `pnpm atlas` and follow th
 ## Where the data comes from
 
 - Companies: [OpenStreetMap](https://www.openstreetmap.org/copyright) (© OpenStreetMap contributors, ODbL), [Wikidata](https://www.wikidata.org) and the companies' own websites.
-- AI and technology scores: company websites and public domain records, collected on 23 December 2026. They show public signs only, not everything a company uses.
+- AI and technology scores: company websites and public domain records, checked again after 30 days. They show public signs only, not everything a company uses.
 - Plans and pitches are AI suggestions. Check them before you use them.

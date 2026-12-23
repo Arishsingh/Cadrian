@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState, useSyncExternalStore, type FormEvent } from "react";
+import { useState, useTransition, useSyncExternalStore, type FormEvent } from "react";
+import { serverProblem } from "@/lib/serverProblem";
 import { signIn, signUp } from "@/lib/actions";
 
 const FIELD =
@@ -23,7 +24,10 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
   const [password, setPassword] = useState("");
   const [visible, setVisible] = useState(false);
   const [remember, setRemember] = useState(false);
-  const [busy, setBusy] = useState(false);
+  const [sending, setSending] = useState(false);
+  /** True until the dashboard has opened, so the button can't be pressed twice. */
+  const [opening, startOpening] = useTransition();
+  const busy = sending || opening;
   const [notice, setNotice] = useState("");
   // False until the page can handle the form. Pressing the button earlier would only reload the page.
   const ready = useSyncExternalStore(noChanges, () => true, () => false);
@@ -32,22 +36,23 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
 
   async function submit(e: FormEvent) {
     e.preventDefault();
+    if (busy) return;
     setNotice("");
-    setBusy(true);
+    setSending(true);
     try {
       const result = registering
         ? await signUp(name, email, password, remember)
         : await signIn(name, password, remember);
       if (result.ok) {
         setPassword("");
-        router.replace("/dashboard");
+        startOpening(() => router.replace("/dashboard"));
       } else {
         setNotice(result.message);
       }
-    } catch {
-      setNotice("Couldn't reach the server. Check your connection and try again.");
+    } catch (error) {
+      setNotice(serverProblem(error));
     } finally {
-      setBusy(false);
+      setSending(false);
     }
   }
 
@@ -103,7 +108,7 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
       </div>
 
       <button type="submit" disabled={busy} className={`mt-8 w-full rounded-lg bg-white py-3.5 font-medium text-stone-900 transition-colors hover:bg-stone-200 ${busy ? "opacity-60" : ""} ${FOCUS}`}>
-        {busy ? copy.busy : copy.button}
+        {opening ? "Opening your dashboard…" : busy ? copy.busy : copy.button}
       </button>
 
       <p role="status" className="mt-4 min-h-6 text-center text-sm">{notice}</p>

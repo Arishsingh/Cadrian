@@ -8,6 +8,7 @@ import type { PlanCompany } from "@/lib/chatTypes";
 import { planCompany } from "@/lib/planActions";
 import type { FullPlan } from "@/lib/planCompany";
 import { downloadPlan } from "@/lib/planPdf";
+import { serverProblem } from "@/lib/serverProblem";
 import { FOCUS, Out, siteName } from "./Companies";
 
 
@@ -52,8 +53,8 @@ export default function Plan({ saved, company: wanted }: Props) {
       if (!answer.chat) return;
       // A refresh then opens the saved plan instead of making it again.
       window.history.replaceState(null, "", `/plan/${answer.chat.id}`);
-    } catch {
-      setProblem("Couldn't reach the server. Check your connection and try again.");
+    } catch (error) {
+      setProblem(serverProblem(error));
     }
   }, []);
 

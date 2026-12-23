@@ -1,0 +1,9 @@
+# Never send local data, settings or build files to Vercel.
+.mongodb
+.env*
+!.env.example
+.next
+node_modules
+.vercel
+.git
+*.tsbuildinfo

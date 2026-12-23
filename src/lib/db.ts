@@ -1,6 +1,7 @@
 import "server-only";
 import { MongoClient, type Binary, type Collection } from "mongodb";
 import type { ChatWork } from "./chatTypes";
+import type { Signals } from "./readiness";
 
 /** nameKey is the name in lower case. People log in with it, so it must be unique. */
 export type User = { name?: string; nameKey?: string; email: string; passwordHash: string; createdAt: Date; lastLoginAt: Date; searchKeys?: string[] };
@@ -12,7 +13,9 @@ export type SavedChat = {
   id: string; email: string; title: string; titleLevel?: number; createdAt: Date; updatedAt: Date;
   messages?: { from: "you" | "bot"; text: string; key?: string }[]; results?: { key: string; packed: Binary }[]; work?: ChatWork;
 };
-type Collections = { users: Collection<User>; sessions: Collection<Session>; searches: Collection<SavedSearch>; chats: Collection<SavedChat> };
+/** Public signs of AI and technology, by a company's domain. */
+export type SavedSignals = { domain: string; signals: Signals; savedAt: Date };
+type Collections = { users: Collection<User>; sessions: Collection<Session>; searches: Collection<SavedSearch>; chats: Collection<SavedChat>; signals: Collection<SavedSignals> };
 
 // Kept on globalThis so reloads during development reuse one connection.
 const store = globalThis as unknown as { collections?: Promise<Collections> };
@@ -33,6 +36,7 @@ async function connect(uri: string): Promise<Collections> {
     const sessions = db.collection<Session>("sessions");
     const searches = db.collection<SavedSearch>("searches");
     const chats = db.collection<SavedChat>("chats");
+    const signals = db.collection<SavedSignals>("signals");
     // One at a time, so that only one connection has to be opened.
     await users.createIndex({ email: 1 }, { unique: true });
     // Accounts without a nameKey are skipped by this rule.
@@ -44,7 +48,9 @@ async function connect(uri: string): Promise<Collections> {
     await searches.createIndex({ savedAt: 1 }, { expireAfterSeconds: 7 * 24 * 60 * 60 });
     await chats.createIndex({ id: 1 }, { unique: true });
     await chats.createIndex({ email: 1, updatedAt: -1 });
-    return { users, sessions, searches, chats };
+    await signals.createIndex({ domain: 1 }, { unique: true });
+    await signals.createIndex({ savedAt: 1 }, { expireAfterSeconds: 30 * 24 * 60 * 60 });
+    return { users, sessions, searches, chats, signals };
   } catch (error) {
     await client.close().catch(() => {});
     throw error;

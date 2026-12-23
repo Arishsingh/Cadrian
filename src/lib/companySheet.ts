@@ -1,7 +1,7 @@
 import { googleMapsUrl, linkedInLinks, whatTheyDo, type Company } from "./companies";
 
 export const fileName = (label: string, type: "xlsx" | "pdf") =>
-  `companies-${label.replace(/[^\p{L}\p{M}\p{N}]+/gu, "-").replace(/^-|-$/g, "").slice(0, 60)}.${type}`;
+  `${/^companies/i.test(label) ? "" : "companies-"}${label.replace(/[^\p{L}\p{M}\p{N}]+/gu, "-").replace(/^-|-$/g, "").slice(0, 60)}.${type}`;
 
 /** Makes a real Excel file in the browser and downloads it. */
 export async function downloadSheet(companies: Company[], label: string) {

@@ -1,15 +1,15 @@
 import "server-only";
-import { lookup as findAddress } from "node:dns";
+import { lookup, Resolver } from "node:dns/promises";
 import http from "node:http";
 import https from "node:https";
 import { BlockList, isIP, type LookupFunction } from "node:net";
-import type { Company } from "./companies";
+import { linkedInLinks, type Company } from "./companies";
 import { findLinkedIn, founderPage, pickPage, type LinkedInPage } from "./linkedin";
 
 const PAGE_LIMIT = 1_500_000; // Characters.
 const ONE_SITE_MS = 12_000;
-const ALL_SITES_MS = 22_000;
-const AT_ONCE = 40;
+const ALL_SITES_MS = 26_000;
+const AT_ONCE = 70;
 
 // Web addresses come from open map data that anyone can edit. These rules stop one from pointing
 // this server at itself or at other machines on a private network.
@@ -20,17 +20,29 @@ for (const [net, bits] of [["0.0.0.0", 8], ["10.0.0.0", 8], ["100.64.0.0", 10], 
 /** Only IPv4 is used, so there is one list of private addresses to get right. */
 export const isPublic = (address: string) => isIP(address) === 4 && !privateV4.check(address, "ipv4");
 
+const resolver = new Resolver({ timeout: 2500, tries: 2 });
+/** The computer's own lookup handles only four names at a time, which is too slow for a long list. It is used only when the direct question fails. */
+const findAddresses = (hostname: string) =>
+  resolver.resolve4(hostname).catch(async () => (await lookup(hostname, { family: 4, all: true })).map((a) => a.address));
+
 /** Checked at the moment of connecting, so an address can't change after the check. */
 const publicOnly: LookupFunction = (hostname, options, done) =>
-  findAddress(hostname, { family: 4, all: true }, (error, found) => {
-    const safe = error ? [] : found.filter((a) => isPublic(a.address));
-    if (safe.length === 0) return done(error ?? new Error("Not a public address"), "", 4);
-    if (options.all) done(null, safe);
-    else done(null, safe[0].address, 4);
-  });
+  findAddresses(hostname).then(
+    (found) => {
+      const safe = found.filter(isPublic).map((address) => ({ address, family: 4 }));
+      if (safe.length === 0) return done(new Error("Not a public address"), "", 4);
+      if (options.all) done(null, safe);
+      else done(null, safe[0].address, 4);
+    },
+    (error) => done(error, "", 4),
+  );
 
-function readPage(address: string, signal: AbortSignal, redirects = 3): Promise<string> {
+export function readPage(address: string, signal: AbortSignal, redirects = 3, onAnswer?: (headers: http.IncomingHttpHeaders, address: string) => void): Promise<string> {
   return new Promise((resolve, reject) => {
+    // Some connections close without an error, so the time limit also ends the wait by itself.
+    if (signal.aborted) return reject(signal.reason);
+    let page = "";
+    signal.addEventListener("abort", () => (page ? resolve(page) : reject(signal.reason)), { once: true });
     const url = new URL(address);
     // A typed IP address would skip the check above, so names only.
     if (!/^https?:$/.test(url.protocol) || url.port || url.username || isIP(url.hostname) || url.hostname.startsWith("[")) return reject(new Error("Address not allowed"));
@@ -39,15 +51,19 @@ function readPage(address: string, signal: AbortSignal, redirects = 3): Promise<
       headers: { "User-Agent": "Mozilla/5.0 (compatible; local-business-finder/0.1)", Accept: "text/html", "Accept-Encoding": "identity", "Accept-Language": "en" },
     }, (response) => {
       const { statusCode = 0, headers } = response;
+      // Listening from the start matters: an error nobody listens to would stop the whole server, not only this page.
+      // A slow page is still useful as far as it got.
+      response.on("error", (error) => (page ? resolve(page) : reject(error)));
       if (statusCode >= 300 && statusCode < 400 && headers.location && redirects > 0) {
         response.destroy();
-        return resolve(readPage(new URL(headers.location, url).href, signal, redirects - 1));
+        const next = URL.canParse(headers.location, url.href) ? new URL(headers.location, url).href : "";
+        return next ? resolve(readPage(next, signal, redirects - 1, onAnswer)) : reject(new Error("Broken redirect"));
       }
       if (statusCode !== 200 || !/text\/html/i.test(headers["content-type"] ?? "")) {
         response.destroy();
         return reject(new Error("No page"));
       }
-      let page = "";
+      onAnswer?.(headers, url.href);
       response.setEncoding("utf8");
       response.on("data", (part: string) => {
         page += part;
@@ -57,8 +73,7 @@ function readPage(address: string, signal: AbortSignal, redirects = 3): Promise<
         }
       });
       response.on("end", () => resolve(page));
-      // A slow page is still useful as far as it got.
-      response.on("error", (error) => (page ? resolve(page) : reject(error)));
+      response.on("close", () => (page ? resolve(page) : reject(new Error("Closed early"))));
     });
     request.on("error", reject);
   });
@@ -114,6 +129,8 @@ function withoutTags(page: string) {
   return text;
 }
 
+export const pageWords = (page: string) => decode(withoutTags(page)).replace(/\s+/g, " ");
+
 /** The words a visitor sees on a company's home page, without menus. Empty when the site can't be read. */
 export async function readWords(website: string, max: number): Promise<string> {
   try {
@@ -129,7 +146,9 @@ export async function readWords(website: string, max: number): Promise<string> {
 
 /** Reads each company's own website for a missing description and for its exact LinkedIn page. */
 export async function readSites(companies: Company[]): Promise<Company[]> {
-  const waiting = [...new Set(companies.flatMap((c) => c.website ?? []))];
+  // Companies that still miss something go first, in case there are too many to read in time.
+  const missing = (c: Company) => !c.about || linkedInLinks(c).length === 0;
+  const waiting = [...new Set([...companies.filter(missing), ...companies.filter((c) => !missing(c) && c.founders?.some((f) => !f.linkedin))].flatMap((c) => c.website ?? []))];
   const found = new Map<string, { about?: string; pages: LinkedInPage[] }>();
   const allDone = AbortSignal.timeout(ALL_SITES_MS);
   await Promise.all(

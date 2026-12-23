@@ -1,6 +1,4 @@
-import signals from "./signals.json";
-
-/** What a company shows in public: its website, and the domain records that prove it registered with a tool. Collected on 23 December 2026. */
+/** What a company shows in public: its website, and the domain records that prove it registered with a tool. */
 export type Signals = {
   /** False when the website couldn't be read, so only the domain records count. */
   read: boolean;
@@ -28,5 +26,3 @@ export function score(s: Signals) {
     (s.cloud.length > 0 ? 20 : 0) + (s.mail ? 15 : 0) + upTo(30, s.work.length * 5) + upTo(20, s.dev.length * 5 + (s.api ? 10 : 0)) + upTo(15, s.safety.length * 5 + (s.hsts ? 5 : 0));
   return { ai, tech };
 }
-
-export const signalsOf = (id: string) => (signals as Record<string, Signals>)[id];

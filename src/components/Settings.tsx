@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
+import { serverProblem } from "@/lib/serverProblem";
 import { changePassword, clearCompanies } from "@/lib/actions";
 
 const FOCUS = "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white";
@@ -28,8 +29,8 @@ export default function Settings({ name, email, companyCount, onCleared }: Props
         setCurrent("");
         setNext("");
       }
-    } catch {
-      setPasswordNote("Couldn't reach the server. Try again.");
+    } catch (error) {
+      setPasswordNote(serverProblem(error));
     } finally {
       setBusy(false);
     }
@@ -41,8 +42,8 @@ export default function Settings({ name, email, companyCount, onCleared }: Props
       const result = await clearCompanies();
       if (result.ok) onCleared();
       setCompanyNote(result.ok ? "Company list cleared." : result.message);
-    } catch {
-      setCompanyNote("Couldn't reach the server. Try again.");
+    } catch (error) {
+      setCompanyNote(serverProblem(error));
     }
   }
 
